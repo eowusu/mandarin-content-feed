@@ -1,8 +1,8 @@
 {
   "feed_version": "2.0.0",
   "version": "2.0.0",
-  "total_cards": 1728,
-  "last_updated": "2026-11-18",
+  "total_cards": 1766,
+  "last_updated": "2026-11-25",
   "concepts": [
     {
       "id": "all",
@@ -1429,7 +1429,8 @@
     },
     "站": {
       "pinyin": "zhàn",
-      "english": "station / stop / to stand (as in 地铁站)"
+      "english": "station / stop / to stand (as in 地铁站)",
+      "antonym": "坐"
     },
     "笔": {
       "pinyin": "bǐ",
@@ -2120,7 +2121,8 @@
     },
     "特": {
       "pinyin": "tè",
-      "english": "special / particular / unusual (as in 特价, 特别)"
+      "english": "special / particular / unusual (as in 特价, 特别)",
+      "antonym": "般"
     },
     "价": {
       "pinyin": "jià",
@@ -2783,6 +2785,24 @@
     "羽": {
       "pinyin": "yǔ",
       "english": "feather / plume"
+    },
+    "般": {
+      "pinyin": "bān",
+      "english": "sort / kind / ordinary (in 一般 usually / ordinary)",
+      "antonym": "特"
+    },
+    "苏": {
+      "pinyin": "sū",
+      "english": "revive / phonetic in 苏打水 (sparkling water / soda water)"
+    },
+    "坐": {
+      "pinyin": "zuò",
+      "english": "to sit / to take a seat / travel by",
+      "antonym": "站"
+    },
+    "除": {
+      "pinyin": "chú",
+      "english": "besides / except for / to remove (in 除了 besides)"
     }
   },
   "cards": [
@@ -18340,6 +18360,348 @@
       "type": "word",
       "concept": "verbs_adjectives",
       "date_added": "2026-11-18"
+    },
+    {
+      "id": "card_1729",
+      "hanzi": "一般",
+      "pinyin": "yìbān",
+      "english": "usually / generally / ordinary",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1730",
+      "hanzi": "我爸爸这里一般很热，但是今年冬天特别冷。",
+      "pinyin": "Wǒ bàba zhèlǐ yìbān hěn rè, dànshì jīnnián dōngtiān tèbié lěng.",
+      "english": "It’s usually very hot where my dad lives, but this winter is especially cold.",
+      "type": "sentence",
+      "concept": "weather",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1731",
+      "hanzi": "你每年都在你爸爸这里过感恩节吗？",
+      "pinyin": "Nǐ měinián dōu zài nǐ bàba zhèlǐ guò Gǎn'ēnjié ma?",
+      "english": "Do you spend Thanksgiving at your dad’s place every year?",
+      "type": "sentence",
+      "concept": "time",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1732",
+      "hanzi": "你打算在那里住多长时间？",
+      "pinyin": "Nǐ dǎsuan zài nàlǐ zhù duō cháng shíjiān?",
+      "english": "How long are you planning to stay there?",
+      "type": "sentence",
+      "concept": "time",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1733",
+      "hanzi": "我上个星期五来爸爸这里。我打算这个星期五回家。",
+      "pinyin": "Wǒ shàng gè xīngqīwǔ lái bàba zhèlǐ. Wǒ dǎsuan zhège xīngqīwǔ huíjiā.",
+      "english": "I came to my dad’s place last Friday. I plan to go home this Friday.",
+      "type": "sentence",
+      "concept": "time",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1734",
+      "hanzi": "画画",
+      "pinyin": "huàhuà",
+      "english": "to draw / to paint",
+      "type": "word",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1735",
+      "hanzi": "画画儿",
+      "pinyin": "huàhuàr",
+      "english": "to draw / to paint",
+      "type": "word",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1736",
+      "hanzi": "她画画画得怎么样？",
+      "pinyin": "Tā huàhuà huà de zěnmeyàng?",
+      "english": "How well can she draw?",
+      "type": "sentence",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1737",
+      "hanzi": "请",
+      "pinyin": "qǐng",
+      "english": "please / to invite / to treat",
+      "type": "word",
+      "concept": "greetings",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1738",
+      "hanzi": "请进",
+      "pinyin": "qǐng jìn",
+      "english": "please come in",
+      "type": "word",
+      "concept": "greetings",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1739",
+      "hanzi": "请进。",
+      "pinyin": "Qǐng jìn.",
+      "english": "Please come in.",
+      "type": "sentence",
+      "concept": "greetings",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1740",
+      "hanzi": "请坐",
+      "pinyin": "qǐng zuò",
+      "english": "please have a seat",
+      "type": "word",
+      "concept": "greetings",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1741",
+      "hanzi": "请喝茶",
+      "pinyin": "qǐng hē chá",
+      "english": "please have some tea",
+      "type": "word",
+      "concept": "greetings",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1742",
+      "hanzi": "请吃",
+      "pinyin": "qǐng chī",
+      "english": "please eat / help yourself",
+      "type": "word",
+      "concept": "greetings",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1743",
+      "hanzi": "多吃点儿。",
+      "pinyin": "Duō chī diǎnr.",
+      "english": "Have some more.",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1744",
+      "hanzi": "我说英文说得很好，但是我只会说一点汉语和法语。",
+      "pinyin": "Wǒ shuō Yīngwén shuō de hěn hǎo, dànshì wǒ zhǐ huì shuō yìdiǎn Hànyǔ hé Fǎyǔ.",
+      "english": "I speak English very well, but I can only speak a little Chinese and French.",
+      "type": "sentence",
+      "concept": "work_school",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1745",
+      "hanzi": "不错",
+      "pinyin": "búcuò",
+      "english": "not bad / pretty good",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1746",
+      "hanzi": "还不错",
+      "pinyin": "hái búcuò",
+      "english": "pretty good / not bad",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1747",
+      "hanzi": "很不错",
+      "pinyin": "hěn búcuò",
+      "english": "really good / very good",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1748",
+      "hanzi": "非常不错",
+      "pinyin": "fēicháng búcuò",
+      "english": "extremely good",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1749",
+      "hanzi": "真不错",
+      "pinyin": "zhēn búcuò",
+      "english": "really good / awesome",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1750",
+      "hanzi": "还行",
+      "pinyin": "hái xíng",
+      "english": "okay / not bad",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1751",
+      "hanzi": "还可以",
+      "pinyin": "hái kěyǐ",
+      "english": "okay / fairly good",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1752",
+      "hanzi": "苏打水",
+      "pinyin": "sūdǎshuǐ",
+      "english": "sparkling water / soda water",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1753",
+      "hanzi": "祝你和家人感恩节快乐！",
+      "pinyin": "Zhù nǐ hé jiārén Gǎn'ēnjié kuàilè!",
+      "english": "Happy Thanksgiving to you and your family!",
+      "type": "sentence",
+      "concept": "greetings",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1754",
+      "hanzi": "我会说四种语言。",
+      "pinyin": "Wǒ huì shuō sì zhǒng yǔyán.",
+      "english": "I speak four languages.",
+      "type": "sentence",
+      "concept": "work_school",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1755",
+      "hanzi": "特长",
+      "pinyin": "tècháng",
+      "english": "special skill / specialty / strength",
+      "type": "word",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1756",
+      "hanzi": "你的特长是什么？",
+      "pinyin": "Nǐ de tècháng shì shénme?",
+      "english": "What is your special skill?",
+      "type": "sentence",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1757",
+      "hanzi": "说汉语",
+      "pinyin": "shuō Hànyǔ",
+      "english": "to speak Chinese",
+      "type": "word",
+      "concept": "work_school",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1758",
+      "hanzi": "说英语",
+      "pinyin": "shuō Yīngyǔ",
+      "english": "to speak English",
+      "type": "word",
+      "concept": "work_school",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1759",
+      "hanzi": "说法语",
+      "pinyin": "shuō Fǎyǔ",
+      "english": "to speak French",
+      "type": "word",
+      "concept": "work_school",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1760",
+      "hanzi": "说日语",
+      "pinyin": "shuō Rìyǔ",
+      "english": "to speak Japanese",
+      "type": "word",
+      "concept": "work_school",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1761",
+      "hanzi": "一种语言",
+      "pinyin": "yì zhǒng yǔyán",
+      "english": "one language",
+      "type": "word",
+      "concept": "work_school",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1762",
+      "hanzi": "两种语言",
+      "pinyin": "liǎng zhǒng yǔyán",
+      "english": "two languages",
+      "type": "word",
+      "concept": "work_school",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1763",
+      "hanzi": "几种语言",
+      "pinyin": "jǐ zhǒng yǔyán",
+      "english": "how many languages / several languages",
+      "type": "word",
+      "concept": "work_school",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1764",
+      "hanzi": "除了",
+      "pinyin": "chúle",
+      "english": "besides / except for",
+      "type": "word",
+      "concept": "phrases",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1765",
+      "hanzi": "这些",
+      "pinyin": "zhèxiē",
+      "english": "these",
+      "type": "word",
+      "concept": "phrases",
+      "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1766",
+      "hanzi": "除了这些，你还有什么特长？",
+      "pinyin": "Chúle zhèxiē, nǐ hái yǒu shénme tècháng?",
+      "english": "What other special talents do you have besides these?",
+      "type": "sentence",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-25"
     }
   ],
   "types": [
@@ -18361,6 +18723,12 @@
     }
   ],
   "dates": [
+    {
+      "id": "2026-11-25",
+      "label": "Nov 25, 2026",
+      "count": 38,
+      "description": "Thanksgiving greetings, special skills (特长), speaking languages, polite invitations (请进/请坐), ratings (还不错/还行/还可以)"
+    },
     {
       "id": "2026-11-18",
       "label": "Nov 18, 2026",
