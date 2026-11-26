@@ -1,8 +1,8 @@
 {
   "feed_version": "2.0.0",
   "version": "2.0.0",
-  "total_cards": 1699,
-  "last_updated": "2026-11-15",
+  "total_cards": 1728,
+  "last_updated": "2026-11-18",
   "concepts": [
     {
       "id": "all",
@@ -1030,7 +1030,8 @@
     },
     "文": {
       "pinyin": "wén",
-      "english": "language / culture"
+      "english": "language / culture",
+      "antonym": "武"
     },
     "斤": {
       "pinyin": "jīn",
@@ -2740,6 +2741,48 @@
     "言": {
       "pinyin": "yán",
       "english": "speech / word / language (in 语言 language)"
+    },
+    "聊": {
+      "pinyin": "liáo",
+      "english": "to chat / to talk"
+    },
+    "田": {
+      "pinyin": "tián",
+      "english": "field / farmland (also surname)"
+    },
+    "诺": {
+      "pinyin": "nuò",
+      "english": "to promise / consent (in 诺敏 Nomin)"
+    },
+    "敏": {
+      "pinyin": "mǐn",
+      "english": "quick / agile / sharp",
+      "antonym": "慢"
+    },
+    "武": {
+      "pinyin": "wǔ",
+      "english": "martial / military (in 武术 martial arts)",
+      "antonym": "文"
+    },
+    "术": {
+      "pinyin": "shù",
+      "english": "art / skill / technique"
+    },
+    "巴": {
+      "pinyin": "bā",
+      "english": "to hope / phonetic in 巴西 (Brazil)"
+    },
+    "跳": {
+      "pinyin": "tiào",
+      "english": "to jump / to leap / to dance"
+    },
+    "舞": {
+      "pinyin": "wǔ",
+      "english": "to dance / dance"
+    },
+    "羽": {
+      "pinyin": "yǔ",
+      "english": "feather / plume"
     }
   },
   "cards": [
@@ -18036,6 +18079,267 @@
       "type": "sentence",
       "concept": "greetings",
       "date_added": "2026-11-15"
+    },
+    {
+      "id": "card_1700",
+      "hanzi": "对你来说",
+      "pinyin": "duì nǐ lái shuō",
+      "english": "for you / from your point of view",
+      "type": "word",
+      "concept": "phrases",
+      "date_added": "2026-11-18"
+    },
+    {
+      "id": "card_1701",
+      "hanzi": "对你来说，今天很冷。",
+      "pinyin": "Duì nǐ lái shuō, jīntiān hěn lěng.",
+      "english": "It’s very cold today for you.",
+      "type": "sentence",
+      "concept": "weather",
+      "date_added": "2026-11-18"
+    },
+    {
+      "id": "card_1702",
+      "hanzi": "因为你不喜欢冷的天气。",
+      "pinyin": "Yīnwèi nǐ bù xǐhuan lěng de tiānqì.",
+      "english": "Because you don’t like cold weather.",
+      "type": "sentence",
+      "concept": "weather",
+      "date_added": "2026-11-18"
+    },
+    {
+      "id": "card_1703",
+      "hanzi": "有些",
+      "pinyin": "yǒuxiē",
+      "english": "some / certain",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-11-18"
+    },
+    {
+      "id": "card_1704",
+      "hanzi": "外国人",
+      "pinyin": "wàiguórén",
+      "english": "foreigner",
+      "type": "word",
+      "concept": "introductions",
+      "date_added": "2026-11-18"
+    },
+    {
+      "id": "card_1705",
+      "hanzi": "对有些外国人来说，他们不喜欢中国。",
+      "pinyin": "Duì yǒuxiē wàiguórén lái shuō, tāmen bù xǐhuan Zhōngguó.",
+      "english": "For some foreigners, they don’t like China.",
+      "type": "sentence",
+      "concept": "phrases",
+      "date_added": "2026-11-18"
+    },
+    {
+      "id": "card_1706",
+      "hanzi": "你今天有时间运动吗？",
+      "pinyin": "Nǐ jīntiān yǒu shíjiān yùndòng ma?",
+      "english": "Do you have time to exercise today?",
+      "type": "sentence",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-18"
+    },
+    {
+      "id": "card_1707",
+      "hanzi": "聊聊",
+      "pinyin": "liáoliao",
+      "english": "to chat a bit",
+      "type": "word",
+      "concept": "phrases",
+      "date_added": "2026-11-18"
+    },
+    {
+      "id": "card_1708",
+      "hanzi": "你有时间聊聊吗？",
+      "pinyin": "Nǐ yǒu shíjiān liáoliao ma?",
+      "english": "Do you have time to chat?",
+      "type": "sentence",
+      "concept": "phrases",
+      "date_added": "2026-11-18"
+    },
+    {
+      "id": "card_1709",
+      "hanzi": "聊天",
+      "pinyin": "liáotiān",
+      "english": "to chat / to have a chat",
+      "type": "word",
+      "concept": "phrases",
+      "date_added": "2026-11-18"
+    },
+    {
+      "id": "card_1710",
+      "hanzi": "我常常跟朋友聊天。",
+      "pinyin": "Wǒ chángcháng gēn péngyou liáotiān.",
+      "english": "I often chat with my friends.",
+      "type": "sentence",
+      "concept": "phrases",
+      "date_added": "2026-11-18"
+    },
+    {
+      "id": "card_1711",
+      "hanzi": "我经常跟朋友聊天。",
+      "pinyin": "Wǒ jīngcháng gēn péngyou liáotiān.",
+      "english": "I often chat with my friends.",
+      "type": "sentence",
+      "concept": "phrases",
+      "date_added": "2026-11-18"
+    },
+    {
+      "id": "card_1712",
+      "hanzi": "西田想教诺敏什么？",
+      "pinyin": "Xītián xiǎng jiāo Nuòmǐn shénme?",
+      "english": "What does Nishida want to teach Nomin?",
+      "type": "sentence",
+      "concept": "work_school",
+      "date_added": "2026-11-18"
+    },
+    {
+      "id": "card_1713",
+      "hanzi": "武术",
+      "pinyin": "wǔshù",
+      "english": "martial arts",
+      "type": "word",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-18"
+    },
+    {
+      "id": "card_1714",
+      "hanzi": "练武术",
+      "pinyin": "liàn wǔshù",
+      "english": "to practice martial arts",
+      "type": "word",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-18"
+    },
+    {
+      "id": "card_1715",
+      "hanzi": "巴西",
+      "pinyin": "Bāxī",
+      "english": "Brazil",
+      "type": "word",
+      "concept": "places",
+      "date_added": "2026-11-18"
+    },
+    {
+      "id": "card_1716",
+      "hanzi": "我和老婆都喜欢看书，但是她比我更喜欢。",
+      "pinyin": "Wǒ hé lǎopó dōu xǐhuan kànshū, dànshì tā bǐ wǒ gèng xǐhuan.",
+      "english": "My wife and I both like reading, but she likes it more than I do.",
+      "type": "sentence",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-18"
+    },
+    {
+      "id": "card_1717",
+      "hanzi": "我老婆跳舞跳得比我好一点。",
+      "pinyin": "Wǒ lǎopó tiàowǔ tiào de bǐ wǒ hǎo yìdiǎn.",
+      "english": "My wife dances a little better than I do.",
+      "type": "sentence",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-18"
+    },
+    {
+      "id": "card_1718",
+      "hanzi": "好得多",
+      "pinyin": "hǎo de duō",
+      "english": "much better",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-11-18"
+    },
+    {
+      "id": "card_1719",
+      "hanzi": "我老婆跳舞跳得比我好得多。",
+      "pinyin": "Wǒ lǎopó tiàowǔ tiào de bǐ wǒ hǎo de duō.",
+      "english": "My wife dances much better than I do.",
+      "type": "sentence",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-18"
+    },
+    {
+      "id": "card_1720",
+      "hanzi": "我弹钢琴弹得没有我老婆好。",
+      "pinyin": "Wǒ tán gāngqín tán de méiyǒu wǒ lǎopó hǎo.",
+      "english": "I don’t play the piano as well as my wife.",
+      "type": "sentence",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-18"
+    },
+    {
+      "id": "card_1721",
+      "hanzi": "跳舞",
+      "pinyin": "tiàowǔ",
+      "english": "to dance",
+      "type": "word",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-18"
+    },
+    {
+      "id": "card_1722",
+      "hanzi": "羽毛",
+      "pinyin": "yǔmáo",
+      "english": "feather",
+      "type": "word",
+      "concept": "objects",
+      "date_added": "2026-11-18"
+    },
+    {
+      "id": "card_1723",
+      "hanzi": "羽毛球",
+      "pinyin": "yǔmáoqiú",
+      "english": "badminton",
+      "type": "word",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-18"
+    },
+    {
+      "id": "card_1724",
+      "hanzi": "打羽毛球",
+      "pinyin": "dǎ yǔmáoqiú",
+      "english": "to play badminton",
+      "type": "word",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-18"
+    },
+    {
+      "id": "card_1725",
+      "hanzi": "她羽毛球和乒乓球都打得很好。",
+      "pinyin": "Tā yǔmáoqiú hé pīngpāngqiú dōu dǎ de hěn hǎo.",
+      "english": "She’s very good at both badminton and table tennis.",
+      "type": "sentence",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-18"
+    },
+    {
+      "id": "card_1726",
+      "hanzi": "意大利菜",
+      "pinyin": "Yìdàlì cài",
+      "english": "Italian food / cuisine",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-11-18"
+    },
+    {
+      "id": "card_1727",
+      "hanzi": "我中国菜和意大利菜都喜欢吃。",
+      "pinyin": "Wǒ Zhōngguó cài hé Yìdàlì cài dōu xǐhuan chī.",
+      "english": "I like both Chinese and Italian food.",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-11-18"
+    },
+    {
+      "id": "card_1728",
+      "hanzi": "很慢",
+      "pinyin": "hěn màn",
+      "english": "very slow",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-11-18"
     }
   ],
   "types": [
@@ -18057,6 +18361,12 @@
     }
   ],
   "dates": [
+    {
+      "id": "2026-11-18",
+      "label": "Nov 18, 2026",
+      "count": 29,
+      "description": "Point of view (对…来说), chatting (聊天/聊聊), martial arts (练武术), dancing & badminton (跳舞/打羽毛球), degree comparisons (比/没有)"
+    },
     {
       "id": "2026-11-15",
       "label": "Nov 15, 2026",
