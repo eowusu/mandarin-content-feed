@@ -1,8 +1,8 @@
 {
   "feed_version": "2.0.0",
   "version": "2.0.0",
-  "total_cards": 1766,
-  "last_updated": "2026-11-25",
+  "total_cards": 1813,
+  "last_updated": "2026-11-26",
   "concepts": [
     {
       "id": "all",
@@ -1857,7 +1857,8 @@
     },
     "饿": {
       "pinyin": "è",
-      "english": "hungry"
+      "english": "hungry",
+      "antonym": "饱"
     },
     "馆": {
       "pinyin": "guǎn",
@@ -2803,6 +2804,43 @@
     "除": {
       "pinyin": "chú",
       "english": "besides / except for / to remove (in 除了 besides)"
+    },
+    "饱": {
+      "pinyin": "bǎo",
+      "english": "full / satiated (from eating)",
+      "antonym": "饿"
+    },
+    "辣": {
+      "pinyin": "là",
+      "english": "spicy / hot / pungent"
+    },
+    "世": {
+      "pinyin": "shì",
+      "english": "world / generation / era (in 世界 world)"
+    },
+    "界": {
+      "pinyin": "jiè",
+      "english": "boundary / world / realm (in 世界 world)"
+    },
+    "安": {
+      "pinyin": "ān",
+      "english": "peaceful / safe / quiet (in 晚安 good night)"
+    },
+    "功": {
+      "pinyin": "gōng",
+      "english": "skill / achievement / merit (in 功夫 kung fu)"
+    },
+    "试": {
+      "pinyin": "shì",
+      "english": "to test / to try / exam (in 面试 interview)"
+    },
+    "官": {
+      "pinyin": "guān",
+      "english": "official / officer / examiner (in 面试官 interviewer)"
+    },
+    "树": {
+      "pinyin": "shù",
+      "english": "tree"
     }
   },
   "cards": [
@@ -18702,6 +18740,429 @@
       "type": "sentence",
       "concept": "sports_hobbies",
       "date_added": "2026-11-25"
+    },
+    {
+      "id": "card_1767",
+      "hanzi": "大餐",
+      "pinyin": "dàcān",
+      "english": "feast / big meal",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1768",
+      "hanzi": "感恩节大餐",
+      "pinyin": "Gǎn'ēnjié dàcān",
+      "english": "Thanksgiving dinner / Thanksgiving feast",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1769",
+      "hanzi": "饱",
+      "pinyin": "bǎo",
+      "english": "full (from eating)",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1770",
+      "hanzi": "我吃了很多，我现在很饱。",
+      "pinyin": "Wǒ chī le hěn duō, wǒ xiànzài hěn bǎo.",
+      "english": "I ate a lot. I’m really full now.",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1771",
+      "hanzi": "火鸡",
+      "pinyin": "huǒjī",
+      "english": "turkey",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1772",
+      "hanzi": "我这里今天比昨天更冷。",
+      "pinyin": "Wǒ zhèlǐ jīntiān bǐ zuótiān gèng lěng.",
+      "english": "It’s colder here today than yesterday.",
+      "type": "sentence",
+      "concept": "weather",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1773",
+      "hanzi": "冷多了",
+      "pinyin": "lěng duō le",
+      "english": "much colder",
+      "type": "word",
+      "concept": "weather",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1774",
+      "hanzi": "冷一点",
+      "pinyin": "lěng yìdiǎn",
+      "english": "a little colder",
+      "type": "word",
+      "concept": "weather",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1775",
+      "hanzi": "对我来说，昨天很冷，今天更冷。",
+      "pinyin": "Duì wǒ lái shuō, zuótiān hěn lěng, jīntiān gèng lěng.",
+      "english": "It was cold yesterday, but today is even colder for me.",
+      "type": "sentence",
+      "concept": "weather",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1776",
+      "hanzi": "旧金山现在下雨。",
+      "pinyin": "Jiùjīnshān xiànzài xiàyǔ.",
+      "english": "It’s raining in San Francisco now.",
+      "type": "sentence",
+      "concept": "weather",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1777",
+      "hanzi": "看一下",
+      "pinyin": "kàn yíxià",
+      "english": "to take a look / to check",
+      "type": "word",
+      "concept": "phrases",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1778",
+      "hanzi": "我不知道，我看一下。",
+      "pinyin": "Wǒ bù zhīdào, wǒ kàn yíxià.",
+      "english": "I’m not sure. Let me check.",
+      "type": "sentence",
+      "concept": "phrases",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1779",
+      "hanzi": "明天就回去了，开心吗？",
+      "pinyin": "Míngtiān jiù huíqù le, kāixīn ma?",
+      "english": "You’re going back tomorrow. Are you happy about that?",
+      "type": "sentence",
+      "concept": "time",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1780",
+      "hanzi": "金矿",
+      "pinyin": "jīnkuàng",
+      "english": "gold mine",
+      "type": "word",
+      "concept": "objects",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1781",
+      "hanzi": "看起来很好吃。",
+      "pinyin": "Kàn qǐlái hěn hǎochī.",
+      "english": "It looks delicious.",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1782",
+      "hanzi": "好听",
+      "pinyin": "hǎotīng",
+      "english": "pleasant to listen to / nice-sounding",
+      "type": "word",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1783",
+      "hanzi": "这首歌听起来很好听。",
+      "pinyin": "Zhè shǒu gē tīng qǐlái hěn hǎotīng.",
+      "english": "This song sounds really nice.",
+      "type": "sentence",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1784",
+      "hanzi": "这首歌听起来很美。",
+      "pinyin": "Zhè shǒu gē tīng qǐlái hěn měi.",
+      "english": "This song sounds really beautiful.",
+      "type": "sentence",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1785",
+      "hanzi": "辣",
+      "pinyin": "là",
+      "english": "spicy / hot",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1786",
+      "hanzi": "这个菜吃起来很辣。",
+      "pinyin": "Zhège cài chī qǐlái hěn là.",
+      "english": "This dish tastes very spicy.",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1787",
+      "hanzi": "你能吃辣吗？",
+      "pinyin": "Nǐ néng chī là ma?",
+      "english": "Can you eat spicy food?",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1788",
+      "hanzi": "片",
+      "pinyin": "piàn",
+      "english": "slice / flat piece / film",
+      "type": "word",
+      "concept": "objects",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1789",
+      "hanzi": "一片面包",
+      "pinyin": "yí piàn miànbāo",
+      "english": "a slice of bread",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1790",
+      "hanzi": "一个面包有很多片。",
+      "pinyin": "Yí gè miànbāo yǒu hěn duō piàn.",
+      "english": "A loaf of bread has many slices.",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1791",
+      "hanzi": "我这些年一直在学汉语。",
+      "pinyin": "Wǒ zhèxiē nián yìzhí zài xué Hànyǔ.",
+      "english": "I’ve been learning Chinese all these years.",
+      "type": "sentence",
+      "concept": "work_school",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1792",
+      "hanzi": "我今天一直在工作。",
+      "pinyin": "Wǒ jīntiān yìzhí zài gōngzuò.",
+      "english": "I’ve been working all day today.",
+      "type": "sentence",
+      "concept": "work_school",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1793",
+      "hanzi": "他今天下午一直在打游戏。",
+      "pinyin": "Tā jīntiān xiàwǔ yìzhí zài dǎ yóuxì.",
+      "english": "He’s been playing video games all afternoon.",
+      "type": "sentence",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1794",
+      "hanzi": "中国历史",
+      "pinyin": "Zhōngguó lìshǐ",
+      "english": "Chinese history",
+      "type": "word",
+      "concept": "work_school",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1795",
+      "hanzi": "世界",
+      "pinyin": "shìjiè",
+      "english": "world",
+      "type": "word",
+      "concept": "places",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1796",
+      "hanzi": "世界历史",
+      "pinyin": "shìjiè lìshǐ",
+      "english": "world history",
+      "type": "word",
+      "concept": "work_school",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1797",
+      "hanzi": "四种语言",
+      "pinyin": "sì zhǒng yǔyán",
+      "english": "four languages",
+      "type": "word",
+      "concept": "work_school",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1798",
+      "hanzi": "意大利语",
+      "pinyin": "Yìdàlìyǔ",
+      "english": "Italian (language)",
+      "type": "word",
+      "concept": "work_school",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1799",
+      "hanzi": "要睡觉了吗？",
+      "pinyin": "Yào shuìjiào le ma?",
+      "english": "Are you going to bed?",
+      "type": "sentence",
+      "concept": "time",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1800",
+      "hanzi": "晚安",
+      "pinyin": "wǎn'ān",
+      "english": "good night",
+      "type": "word",
+      "concept": "greetings",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1801",
+      "hanzi": "晚安！",
+      "pinyin": "Wǎn'ān!",
+      "english": "Good night!",
+      "type": "sentence",
+      "concept": "greetings",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1802",
+      "hanzi": "除了……，还……",
+      "pinyin": "chúle..., hái...",
+      "english": "besides..., also...",
+      "type": "word",
+      "concept": "phrases",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1803",
+      "hanzi": "他除了喜欢唱歌，还喜欢看电影。",
+      "pinyin": "Tā chúle xǐhuan chànggē, hái xǐhuan kàn diànyǐng.",
+      "english": "Besides liking singing, he also likes watching movies.",
+      "type": "sentence",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1804",
+      "hanzi": "除了姐姐，我还有一个哥哥。",
+      "pinyin": "Chúle jiějie, wǒ hái yǒu yí gè gēge.",
+      "english": "Besides an older sister, I also have an older brother.",
+      "type": "sentence",
+      "concept": "family",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1805",
+      "hanzi": "功夫",
+      "pinyin": "gōngfu",
+      "english": "kung fu / martial arts",
+      "type": "word",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1806",
+      "hanzi": "中国功夫",
+      "pinyin": "Zhōngguó gōngfu",
+      "english": "Chinese kung fu",
+      "type": "word",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1807",
+      "hanzi": "我还会中国功夫。",
+      "pinyin": "Wǒ hái huì Zhōngguó gōngfu.",
+      "english": "I also know Chinese kung fu.",
+      "type": "sentence",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1808",
+      "hanzi": "面试",
+      "pinyin": "miànshì",
+      "english": "interview / job interview",
+      "type": "word",
+      "concept": "work_school",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1809",
+      "hanzi": "面试官",
+      "pinyin": "miànshìguān",
+      "english": "interviewer",
+      "type": "word",
+      "concept": "work_school",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1810",
+      "hanzi": "大树",
+      "pinyin": "dàshù",
+      "english": "big tree (also given name Dashu)",
+      "type": "word",
+      "concept": "objects",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1811",
+      "hanzi": "我会说四种语言：英语、法语、意大利语和汉语。",
+      "pinyin": "Wǒ huì shuō sì zhǒng yǔyán: Yīngyǔ, Fǎyǔ, Yìdàlìyǔ hé Hànyǔ.",
+      "english": "I speak four languages: English, French, Italian, and Chinese.",
+      "type": "sentence",
+      "concept": "work_school",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1812",
+      "hanzi": "你的汉语说得不错，你会唱汉语歌吗？",
+      "pinyin": "Nǐ de Hànyǔ shuō de búcuò, nǐ huì chàng Hànyǔ gē ma?",
+      "english": "You speak Chinese pretty well; can you sing Chinese songs?",
+      "type": "sentence",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-26"
+    },
+    {
+      "id": "card_1813",
+      "hanzi": "会，我唱汉语歌唱得还可以。",
+      "pinyin": "Huì, wǒ chàng Hànyǔ gē chàng de hái kěyǐ.",
+      "english": "Yes, I sing Chinese songs fairly well.",
+      "type": "sentence",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-26"
     }
   ],
   "types": [
@@ -18723,6 +19184,12 @@
     }
   ],
   "dates": [
+    {
+      "id": "2026-11-26",
+      "label": "Nov 26, 2026",
+      "count": 47,
+      "description": "Thanksgiving feast & turkey (火鸡), spicy food (辣), ongoing actions (一直在…), besides/also (除了…还…), kung fu & job interviews (面试)"
+    },
     {
       "id": "2026-11-25",
       "label": "Nov 25, 2026",
