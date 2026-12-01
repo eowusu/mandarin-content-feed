@@ -12,117 +12,140 @@
     {
       "id": "top100",
       "name": "Top 100 Characters",
-      "emoji": "💯"
+      "emoji": "💯",
+      "group": "topics"
     },
     {
       "id": "greetings",
       "name": "Greetings & Basics",
-      "emoji": "👋"
+      "emoji": "👋",
+      "group": "topics"
     },
     {
       "id": "introductions",
       "name": "Introductions",
-      "emoji": "🤝"
+      "emoji": "🤝",
+      "group": "topics"
     },
     {
       "id": "family",
       "name": "Family & Relationships",
-      "emoji": "👨‍👩‍👧‍👦"
+      "emoji": "👨‍👩‍👧‍👦",
+      "group": "topics"
     },
     {
       "id": "work_school",
       "name": "Work & School",
-      "emoji": "💼"
+      "emoji": "💼",
+      "group": "topics"
     },
     {
       "id": "time",
       "name": "Time & Dates",
-      "emoji": "⏰"
+      "emoji": "⏰",
+      "group": "topics"
     },
     {
       "id": "numbers",
       "name": "Numbers & Quantities",
-      "emoji": "🔢"
+      "emoji": "🔢",
+      "group": "topics"
     },
     {
       "id": "shopping",
       "name": "Shopping & Money",
-      "emoji": "🛍️"
+      "emoji": "🛍️",
+      "group": "topics"
     },
     {
       "id": "places",
       "name": "Places & Locations",
-      "emoji": "📍"
+      "emoji": "📍",
+      "group": "topics"
     },
     {
       "id": "directions",
       "name": "Directions & Positions",
-      "emoji": "🧭"
+      "emoji": "🧭",
+      "group": "topics"
     },
     {
       "id": "food",
       "name": "Food & Drink",
-      "emoji": "🍜"
+      "emoji": "🍜",
+      "group": "topics"
     },
     {
       "id": "weather",
       "name": "Weather",
-      "emoji": "☀️"
+      "emoji": "☀️",
+      "group": "topics"
     },
     {
       "id": "sports_hobbies",
       "name": "Sports & Entertainment",
-      "emoji": "⚽"
+      "emoji": "⚽",
+      "group": "topics"
     },
     {
       "id": "body_appearance",
       "name": "Body & Appearance",
-      "emoji": "👀"
+      "emoji": "👀",
+      "group": "topics"
     },
     {
       "id": "clothing_colors",
       "name": "Clothing & Colors",
-      "emoji": "👕"
+      "emoji": "👕",
+      "group": "topics"
     },
     {
       "id": "animals",
       "name": "Animals & Pets",
-      "emoji": "🐾"
+      "emoji": "🐾",
+      "group": "topics"
     },
     {
       "id": "verbs_adjectives",
       "name": "Verbs & Adjectives",
-      "emoji": "🏃"
+      "emoji": "🏃",
+      "group": "topics"
     },
     {
       "id": "objects",
       "name": "Objects & Nouns",
-      "emoji": "📱"
+      "emoji": "📱",
+      "group": "topics"
     },
     {
       "id": "phrases",
       "name": "General Phrases",
-      "emoji": "💬"
+      "emoji": "💬",
+      "group": "topics"
     },
     {
       "id": "comparisons",
       "name": "Comparisons",
-      "emoji": "⚖️"
+      "emoji": "⚖️",
+      "group": "grammar"
     },
     {
       "id": "ongoing_actions",
       "name": "Ongoing & Simultaneous",
-      "emoji": "🔄"
+      "emoji": "🔄",
+      "group": "grammar"
     },
     {
       "id": "complements_aspect",
       "name": "Complements & Aspect",
-      "emoji": "🎯"
+      "emoji": "🎯",
+      "group": "grammar"
     },
     {
       "id": "connectors_clauses",
       "name": "Connectors & Clauses",
-      "emoji": "🔗"
+      "emoji": "🔗",
+      "group": "grammar"
     }
   ],
   "char_dictionary": {
