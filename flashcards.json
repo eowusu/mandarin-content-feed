@@ -103,6 +103,26 @@
       "id": "phrases",
       "name": "General Phrases",
       "emoji": "💬"
+    },
+    {
+      "id": "comparisons",
+      "name": "Comparisons",
+      "emoji": "⚖️"
+    },
+    {
+      "id": "ongoing_actions",
+      "name": "Ongoing & Simultaneous",
+      "emoji": "🔄"
+    },
+    {
+      "id": "complements_aspect",
+      "name": "Complements & Aspect",
+      "emoji": "🎯"
+    },
+    {
+      "id": "connectors_clauses",
+      "name": "Connectors & Clauses",
+      "emoji": "🔗"
     }
   ],
   "char_dictionary": {
@@ -3364,7 +3384,11 @@
       "english": "Have you ever been to Egypt?",
       "type": "sentence",
       "concept": "places",
-      "date_added": "2026-09-08"
+      "date_added": "2026-09-08",
+      "concepts": [
+        "places",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_059",
@@ -3373,7 +3397,11 @@
       "english": "I've never been to Egypt.",
       "type": "sentence",
       "concept": "places",
-      "date_added": "2026-09-08"
+      "date_added": "2026-09-08",
+      "concepts": [
+        "places",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_060",
@@ -4357,7 +4385,11 @@
       "english": "but",
       "type": "word",
       "concept": "verbs_adjectives",
-      "date_added": "2026-09-08"
+      "date_added": "2026-09-08",
+      "concepts": [
+        "verbs_adjectives",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_169",
@@ -8848,7 +8880,11 @@
       "english": "to pass / cross / experienced action marker",
       "type": "word",
       "concept": "top100",
-      "date_added": "2026-09-22"
+      "date_added": "2026-09-22",
+      "concepts": [
+        "top100",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_668",
@@ -9694,7 +9730,11 @@
       "english": "I have never eaten mooncakes.",
       "type": "sentence",
       "concept": "food",
-      "date_added": "2026-10-04"
+      "date_added": "2026-10-04",
+      "concepts": [
+        "food",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_762",
@@ -10999,7 +11039,11 @@
       "english": "always / continuously / straight",
       "type": "word",
       "concept": "directions",
-      "date_added": "2026-10-04"
+      "date_added": "2026-10-04",
+      "concepts": [
+        "directions",
+        "ongoing_actions"
+      ]
     },
     {
       "id": "card_907",
@@ -11404,7 +11448,11 @@
       "english": "It rained this week, so it’s not hot.",
       "type": "sentence",
       "concept": "weather",
-      "date_added": "2026-10-06"
+      "date_added": "2026-10-06",
+      "concepts": [
+        "weather",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_952",
@@ -11413,7 +11461,11 @@
       "english": "because ... so ...",
       "type": "word",
       "concept": "phrases",
-      "date_added": "2026-10-06"
+      "date_added": "2026-10-06",
+      "concepts": [
+        "phrases",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_953",
@@ -11548,7 +11600,11 @@
       "english": "if",
       "type": "word",
       "concept": "phrases",
-      "date_added": "2026-10-06"
+      "date_added": "2026-10-06",
+      "concepts": [
+        "phrases",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_968",
@@ -11557,7 +11613,11 @@
       "english": "If you were here, you wouldn’t like summer.",
       "type": "sentence",
       "concept": "weather",
-      "date_added": "2026-10-06"
+      "date_added": "2026-10-06",
+      "concepts": [
+        "weather",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_969",
@@ -11566,7 +11626,11 @@
       "english": "Because it’s 35 to 38 degrees here every day in summer.",
       "type": "sentence",
       "concept": "weather",
-      "date_added": "2026-10-06"
+      "date_added": "2026-10-06",
+      "concepts": [
+        "weather",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_970",
@@ -11602,7 +11666,11 @@
       "english": "Tomorrow will be a little colder than today.",
       "type": "sentence",
       "concept": "weather",
-      "date_added": "2026-10-06"
+      "date_added": "2026-10-06",
+      "concepts": [
+        "weather",
+        "comparisons"
+      ]
     },
     {
       "id": "card_974",
@@ -11611,7 +11679,11 @@
       "english": "than / compared with",
       "type": "word",
       "concept": "phrases",
-      "date_added": "2026-10-06"
+      "date_added": "2026-10-06",
+      "concepts": [
+        "phrases",
+        "comparisons"
+      ]
     },
     {
       "id": "card_975",
@@ -11638,7 +11710,11 @@
       "english": "This movie is much better than that movie.",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-10-06"
+      "date_added": "2026-10-06",
+      "concepts": [
+        "sports_hobbies",
+        "comparisons"
+      ]
     },
     {
       "id": "card_978",
@@ -11647,7 +11723,11 @@
       "english": "This movie isn’t as good as that movie.",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-10-06"
+      "date_added": "2026-10-06",
+      "concepts": [
+        "sports_hobbies",
+        "comparisons"
+      ]
     },
     {
       "id": "card_979",
@@ -11665,7 +11745,11 @@
       "english": "more / even more",
       "type": "word",
       "concept": "phrases",
-      "date_added": "2026-10-06"
+      "date_added": "2026-10-06",
+      "concepts": [
+        "phrases",
+        "comparisons"
+      ]
     },
     {
       "id": "card_981",
@@ -11674,7 +11758,11 @@
       "english": "It will be even hotter tomorrow.",
       "type": "sentence",
       "concept": "weather",
-      "date_added": "2026-10-06"
+      "date_added": "2026-10-06",
+      "concepts": [
+        "weather",
+        "comparisons"
+      ]
     },
     {
       "id": "card_982",
@@ -11683,7 +11771,11 @@
       "english": "It might be even hotter tomorrow.",
       "type": "sentence",
       "concept": "weather",
-      "date_added": "2026-10-06"
+      "date_added": "2026-10-06",
+      "concepts": [
+        "weather",
+        "comparisons"
+      ]
     },
     {
       "id": "card_983",
@@ -11701,7 +11793,11 @@
       "english": "Today is much hotter than yesterday.",
       "type": "sentence",
       "concept": "weather",
-      "date_added": "2026-10-06"
+      "date_added": "2026-10-06",
+      "concepts": [
+        "weather",
+        "comparisons"
+      ]
     },
     {
       "id": "card_985",
@@ -11710,7 +11806,11 @@
       "english": "Tomorrow might be much colder than today.",
       "type": "sentence",
       "concept": "weather",
-      "date_added": "2026-10-06"
+      "date_added": "2026-10-06",
+      "concepts": [
+        "weather",
+        "comparisons"
+      ]
     },
     {
       "id": "card_986",
@@ -11719,7 +11819,11 @@
       "english": "It’s autumn now, but it’s very hot where I am.",
       "type": "sentence",
       "concept": "weather",
-      "date_added": "2026-10-06"
+      "date_added": "2026-10-06",
+      "concepts": [
+        "weather",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_987",
@@ -11728,7 +11832,11 @@
       "english": "Autumn is much hotter than summer where I live.",
       "type": "sentence",
       "concept": "weather",
-      "date_added": "2026-10-06"
+      "date_added": "2026-10-06",
+      "concepts": [
+        "weather",
+        "comparisons"
+      ]
     },
     {
       "id": "card_988",
@@ -11737,7 +11845,12 @@
       "english": "I like autumn here the most because it’s much hotter than summer.",
       "type": "sentence",
       "concept": "weather",
-      "date_added": "2026-10-06"
+      "date_added": "2026-10-06",
+      "concepts": [
+        "weather",
+        "comparisons",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_989",
@@ -11755,7 +11868,11 @@
       "english": "Today is a little colder than yesterday.",
       "type": "sentence",
       "concept": "weather",
-      "date_added": "2026-10-09"
+      "date_added": "2026-10-09",
+      "concepts": [
+        "weather",
+        "comparisons"
+      ]
     },
     {
       "id": "card_991",
@@ -11899,7 +12016,11 @@
       "english": "I moved to the United States because I thought Canadian winters were too cold.",
       "type": "sentence",
       "concept": "weather",
-      "date_added": "2026-10-09"
+      "date_added": "2026-10-09",
+      "concepts": [
+        "weather",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_1007",
@@ -11935,7 +12056,12 @@
       "english": "I moved to the South because it’s warmer here.",
       "type": "sentence",
       "concept": "weather",
-      "date_added": "2026-10-09"
+      "date_added": "2026-10-09",
+      "concepts": [
+        "weather",
+        "comparisons",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_1011",
@@ -12241,7 +12367,11 @@
       "english": "He is watching TV.",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-10-11"
+      "date_added": "2026-10-11",
+      "concepts": [
+        "sports_hobbies",
+        "ongoing_actions"
+      ]
     },
     {
       "id": "card_1045",
@@ -12565,7 +12695,11 @@
       "english": "But I forgot.",
       "type": "sentence",
       "concept": "phrases",
-      "date_added": "2026-10-13"
+      "date_added": "2026-10-13",
+      "concepts": [
+        "phrases",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_1081",
@@ -12718,7 +12852,11 @@
       "english": "because",
       "type": "word",
       "concept": "phrases",
-      "date_added": "2026-10-13"
+      "date_added": "2026-10-13",
+      "concepts": [
+        "phrases",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_1098",
@@ -13177,7 +13315,11 @@
       "english": "is running right now",
       "type": "word",
       "concept": "sports_hobbies",
-      "date_added": "2026-10-15"
+      "date_added": "2026-10-15",
+      "concepts": [
+        "sports_hobbies",
+        "ongoing_actions"
+      ]
     },
     {
       "id": "card_1149",
@@ -13186,7 +13328,11 @@
       "english": "in the process of / right now",
       "type": "word",
       "concept": "time",
-      "date_added": "2026-10-15"
+      "date_added": "2026-10-15",
+      "concepts": [
+        "time",
+        "ongoing_actions"
+      ]
     },
     {
       "id": "card_1150",
@@ -13195,7 +13341,11 @@
       "english": "is running right now",
       "type": "word",
       "concept": "sports_hobbies",
-      "date_added": "2026-10-15"
+      "date_added": "2026-10-15",
+      "concepts": [
+        "sports_hobbies",
+        "ongoing_actions"
+      ]
     },
     {
       "id": "card_1151",
@@ -13204,7 +13354,11 @@
       "english": "is running right now",
       "type": "word",
       "concept": "sports_hobbies",
-      "date_added": "2026-10-15"
+      "date_added": "2026-10-15",
+      "concepts": [
+        "sports_hobbies",
+        "ongoing_actions"
+      ]
     },
     {
       "id": "card_1152",
@@ -13213,7 +13367,11 @@
       "english": "running (right now)",
       "type": "word",
       "concept": "sports_hobbies",
-      "date_added": "2026-10-15"
+      "date_added": "2026-10-15",
+      "concepts": [
+        "sports_hobbies",
+        "ongoing_actions"
+      ]
     },
     {
       "id": "card_1153",
@@ -13942,7 +14100,11 @@
       "english": "I prefer KFC.",
       "type": "sentence",
       "concept": "food",
-      "date_added": "2026-10-21"
+      "date_added": "2026-10-21",
+      "concepts": [
+        "food",
+        "comparisons"
+      ]
     },
     {
       "id": "card_1234",
@@ -14257,7 +14419,11 @@
       "english": "to sound / sounds like",
       "type": "word",
       "concept": "verbs_adjectives",
-      "date_added": "2026-10-23"
+      "date_added": "2026-10-23",
+      "concepts": [
+        "verbs_adjectives",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1269",
@@ -14266,7 +14432,11 @@
       "english": "That sounds good.",
       "type": "sentence",
       "concept": "phrases",
-      "date_added": "2026-10-23"
+      "date_added": "2026-10-23",
+      "concepts": [
+        "phrases",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1270",
@@ -15310,7 +15480,11 @@
       "english": "Because my students are all sleeping in the afternoon, I’m not busy then.",
       "type": "sentence",
       "concept": "work_school",
-      "date_added": "2026-10-30"
+      "date_added": "2026-10-30",
+      "concepts": [
+        "work_school",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_1386",
@@ -15319,7 +15493,11 @@
       "english": "I’m very busy in the morning because my students like studying Chinese in the evening.",
       "type": "sentence",
       "concept": "work_school",
-      "date_added": "2026-10-30"
+      "date_added": "2026-10-30",
+      "concepts": [
+        "work_school",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_1387",
@@ -15328,7 +15506,11 @@
       "english": "I may also be a little busy in the evening because my students have woken up.",
       "type": "sentence",
       "concept": "work_school",
-      "date_added": "2026-10-30"
+      "date_added": "2026-10-30",
+      "concepts": [
+        "work_school",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_1388",
@@ -15832,7 +16014,11 @@
       "english": "for me / as far as I’m concerned",
       "type": "word",
       "concept": "phrases",
-      "date_added": "2026-11-03"
+      "date_added": "2026-11-03",
+      "concepts": [
+        "phrases",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_1444",
@@ -15841,7 +16027,11 @@
       "english": "For me, comfortable weather is in the 20s (°C).",
       "type": "sentence",
       "concept": "weather",
-      "date_added": "2026-11-03"
+      "date_added": "2026-11-03",
+      "concepts": [
+        "weather",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_1445",
@@ -15859,7 +16049,11 @@
       "english": "Around 20°C is very comfortable for me.",
       "type": "sentence",
       "concept": "weather",
-      "date_added": "2026-11-03"
+      "date_added": "2026-11-03",
+      "concepts": [
+        "weather",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_1447",
@@ -16219,7 +16413,11 @@
       "english": "How was your day today?",
       "type": "sentence",
       "concept": "greetings",
-      "date_added": "2026-11-05"
+      "date_added": "2026-11-05",
+      "concepts": [
+        "greetings",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1487",
@@ -16309,7 +16507,11 @@
       "english": "That sounds really good.",
       "type": "sentence",
       "concept": "phrases",
-      "date_added": "2026-11-05"
+      "date_added": "2026-11-05",
+      "concepts": [
+        "phrases",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1497",
@@ -16318,7 +16520,11 @@
       "english": "to look / looks like",
       "type": "word",
       "concept": "verbs_adjectives",
-      "date_added": "2026-11-05"
+      "date_added": "2026-11-05",
+      "concepts": [
+        "verbs_adjectives",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1498",
@@ -16327,7 +16533,11 @@
       "english": "It looks good.",
       "type": "sentence",
       "concept": "phrases",
-      "date_added": "2026-11-05"
+      "date_added": "2026-11-05",
+      "concepts": [
+        "phrases",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1499",
@@ -16336,7 +16546,11 @@
       "english": "to taste / tastes like (when eaten)",
       "type": "word",
       "concept": "food",
-      "date_added": "2026-11-05"
+      "date_added": "2026-11-05",
+      "concepts": [
+        "food",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1500",
@@ -16345,7 +16559,11 @@
       "english": "It tastes delicious.",
       "type": "sentence",
       "concept": "food",
-      "date_added": "2026-11-05"
+      "date_added": "2026-11-05",
+      "concepts": [
+        "food",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1501",
@@ -16516,7 +16734,11 @@
       "english": "If I’m really tired, I might stay home and rest. If I’m not tired, I’ll go out and have fun instead of resting.",
       "type": "sentence",
       "concept": "phrases",
-      "date_added": "2026-11-05"
+      "date_added": "2026-11-05",
+      "concepts": [
+        "phrases",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_1520",
@@ -16966,7 +17188,11 @@
       "english": "the same / alike",
       "type": "word",
       "concept": "verbs_adjectives",
-      "date_added": "2026-11-08"
+      "date_added": "2026-11-08",
+      "concepts": [
+        "verbs_adjectives",
+        "comparisons"
+      ]
     },
     {
       "id": "card_1570",
@@ -16975,7 +17201,11 @@
       "english": "Her hair is the same color as her mom’s.",
       "type": "sentence",
       "concept": "body_appearance",
-      "date_added": "2026-11-08"
+      "date_added": "2026-11-08",
+      "concepts": [
+        "body_appearance",
+        "comparisons"
+      ]
     },
     {
       "id": "card_1571",
@@ -17065,7 +17295,11 @@
       "english": "Have you seen her movies?",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-11-11"
+      "date_added": "2026-11-11",
+      "concepts": [
+        "sports_hobbies",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1581",
@@ -17092,7 +17326,11 @@
       "english": "What has he acted in?",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-11-11"
+      "date_added": "2026-11-11",
+      "concepts": [
+        "sports_hobbies",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1584",
@@ -17101,7 +17339,11 @@
       "english": "He was in The Prestige.",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-11-11"
+      "date_added": "2026-11-11",
+      "concepts": [
+        "sports_hobbies",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1585",
@@ -17128,7 +17370,11 @@
       "english": "Have you heard this song?",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-11-11"
+      "date_added": "2026-11-11",
+      "concepts": [
+        "sports_hobbies",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1588",
@@ -17137,7 +17383,11 @@
       "english": "Have you ever been to China?",
       "type": "sentence",
       "concept": "places",
-      "date_added": "2026-11-11"
+      "date_added": "2026-11-11",
+      "concepts": [
+        "places",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1589",
@@ -17155,7 +17405,11 @@
       "english": "He plays basketball really well.",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-11-11"
+      "date_added": "2026-11-11",
+      "concepts": [
+        "sports_hobbies",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1591",
@@ -17236,7 +17490,12 @@
       "english": "But I’m not very good at swimming.",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-11-11"
+      "date_added": "2026-11-11",
+      "concepts": [
+        "sports_hobbies",
+        "complements_aspect",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_1600",
@@ -17290,7 +17549,11 @@
       "english": "I don’t sing very well.",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-11-11"
+      "date_added": "2026-11-11",
+      "concepts": [
+        "sports_hobbies",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1606",
@@ -17353,7 +17616,11 @@
       "english": "She sings very well.",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-11-11"
+      "date_added": "2026-11-11",
+      "concepts": [
+        "sports_hobbies",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1613",
@@ -17362,7 +17629,11 @@
       "english": "She doesn’t sing well.",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-11-11"
+      "date_added": "2026-11-11",
+      "concepts": [
+        "sports_hobbies",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1614",
@@ -17371,7 +17642,11 @@
       "english": "Does she sing well?",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-11-11"
+      "date_added": "2026-11-11",
+      "concepts": [
+        "sports_hobbies",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1615",
@@ -17380,7 +17655,11 @@
       "english": "She sings very well.",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-11-11"
+      "date_added": "2026-11-11",
+      "concepts": [
+        "sports_hobbies",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1616",
@@ -17389,7 +17668,11 @@
       "english": "She doesn’t sing well.",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-11-11"
+      "date_added": "2026-11-11",
+      "concepts": [
+        "sports_hobbies",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1617",
@@ -17398,7 +17681,11 @@
       "english": "Does she sing well?",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-11-11"
+      "date_added": "2026-11-11",
+      "concepts": [
+        "sports_hobbies",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1618",
@@ -17407,7 +17694,11 @@
       "english": "Do you sing well?",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-11-11"
+      "date_added": "2026-11-11",
+      "concepts": [
+        "sports_hobbies",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1619",
@@ -17416,7 +17707,11 @@
       "english": "How well do you sing?",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-11-11"
+      "date_added": "2026-11-11",
+      "concepts": [
+        "sports_hobbies",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1620",
@@ -17695,7 +17990,11 @@
       "english": "at the same time / while / one side",
       "type": "word",
       "concept": "verbs_adjectives",
-      "date_added": "2026-11-15"
+      "date_added": "2026-11-15",
+      "concepts": [
+        "verbs_adjectives",
+        "ongoing_actions"
+      ]
     },
     {
       "id": "card_1651",
@@ -17704,7 +18003,11 @@
       "english": "while doing one thing, doing another",
       "type": "word",
       "concept": "phrases",
-      "date_added": "2026-11-15"
+      "date_added": "2026-11-15",
+      "concepts": [
+        "phrases",
+        "ongoing_actions"
+      ]
     },
     {
       "id": "card_1652",
@@ -17713,7 +18016,11 @@
       "english": "Listen to music while working.",
       "type": "sentence",
       "concept": "work_school",
-      "date_added": "2026-11-15"
+      "date_added": "2026-11-15",
+      "concepts": [
+        "work_school",
+        "ongoing_actions"
+      ]
     },
     {
       "id": "card_1653",
@@ -17722,7 +18029,11 @@
       "english": "Do you like watching TV while eating?",
       "type": "sentence",
       "concept": "food",
-      "date_added": "2026-11-15"
+      "date_added": "2026-11-15",
+      "concepts": [
+        "food",
+        "ongoing_actions"
+      ]
     },
     {
       "id": "card_1654",
@@ -17992,7 +18303,11 @@
       "english": "cannot understand (by listening)",
       "type": "word",
       "concept": "phrases",
-      "date_added": "2026-11-15"
+      "date_added": "2026-11-15",
+      "concepts": [
+        "phrases",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1684",
@@ -18001,7 +18316,11 @@
       "english": "I can’t understand Chinese songs.",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-11-15"
+      "date_added": "2026-11-15",
+      "concepts": [
+        "sports_hobbies",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1685",
@@ -18073,7 +18392,11 @@
       "english": "but / however",
       "type": "word",
       "concept": "phrases",
-      "date_added": "2026-11-15"
+      "date_added": "2026-11-15",
+      "concepts": [
+        "phrases",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_1693",
@@ -18109,7 +18432,11 @@
       "english": "I like listening to music, (but) I don’t sing very well.",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-11-15"
+      "date_added": "2026-11-15",
+      "concepts": [
+        "sports_hobbies",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1697",
@@ -18127,7 +18454,11 @@
       "english": "I also like tennis, but I don’t know how to play.",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-11-15"
+      "date_added": "2026-11-15",
+      "concepts": [
+        "sports_hobbies",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_1699",
@@ -18145,7 +18476,11 @@
       "english": "for you / from your point of view",
       "type": "word",
       "concept": "phrases",
-      "date_added": "2026-11-18"
+      "date_added": "2026-11-18",
+      "concepts": [
+        "phrases",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_1701",
@@ -18154,7 +18489,11 @@
       "english": "It’s very cold today for you.",
       "type": "sentence",
       "concept": "weather",
-      "date_added": "2026-11-18"
+      "date_added": "2026-11-18",
+      "concepts": [
+        "weather",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_1702",
@@ -18163,7 +18502,11 @@
       "english": "Because you don’t like cold weather.",
       "type": "sentence",
       "concept": "weather",
-      "date_added": "2026-11-18"
+      "date_added": "2026-11-18",
+      "concepts": [
+        "weather",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_1703",
@@ -18190,7 +18533,11 @@
       "english": "For some foreigners, they don’t like China.",
       "type": "sentence",
       "concept": "phrases",
-      "date_added": "2026-11-18"
+      "date_added": "2026-11-18",
+      "concepts": [
+        "phrases",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_1706",
@@ -18289,7 +18636,12 @@
       "english": "My wife and I both like reading, but she likes it more than I do.",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-11-18"
+      "date_added": "2026-11-18",
+      "concepts": [
+        "sports_hobbies",
+        "comparisons",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_1717",
@@ -18298,7 +18650,12 @@
       "english": "My wife dances a little better than I do.",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-11-18"
+      "date_added": "2026-11-18",
+      "concepts": [
+        "sports_hobbies",
+        "comparisons",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1718",
@@ -18307,7 +18664,12 @@
       "english": "much better",
       "type": "word",
       "concept": "verbs_adjectives",
-      "date_added": "2026-11-18"
+      "date_added": "2026-11-18",
+      "concepts": [
+        "verbs_adjectives",
+        "comparisons",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1719",
@@ -18316,7 +18678,12 @@
       "english": "My wife dances much better than I do.",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-11-18"
+      "date_added": "2026-11-18",
+      "concepts": [
+        "sports_hobbies",
+        "comparisons",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1720",
@@ -18325,7 +18692,12 @@
       "english": "I don’t play the piano as well as my wife.",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-11-18"
+      "date_added": "2026-11-18",
+      "concepts": [
+        "sports_hobbies",
+        "comparisons",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1721",
@@ -18370,7 +18742,11 @@
       "english": "She’s very good at both badminton and table tennis.",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-11-18"
+      "date_added": "2026-11-18",
+      "concepts": [
+        "sports_hobbies",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1726",
@@ -18415,7 +18791,11 @@
       "english": "It’s usually very hot where my dad lives, but this winter is especially cold.",
       "type": "sentence",
       "concept": "weather",
-      "date_added": "2026-11-25"
+      "date_added": "2026-11-25",
+      "concepts": [
+        "weather",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_1731",
@@ -18469,7 +18849,11 @@
       "english": "How well can she draw?",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-11-25"
+      "date_added": "2026-11-25",
+      "concepts": [
+        "sports_hobbies",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1737",
@@ -18541,7 +18925,12 @@
       "english": "I speak English very well, but I can only speak a little Chinese and French.",
       "type": "sentence",
       "concept": "work_school",
-      "date_added": "2026-11-25"
+      "date_added": "2026-11-25",
+      "concepts": [
+        "work_school",
+        "complements_aspect",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_1745",
@@ -18721,7 +19110,11 @@
       "english": "besides / except for",
       "type": "word",
       "concept": "phrases",
-      "date_added": "2026-11-25"
+      "date_added": "2026-11-25",
+      "concepts": [
+        "phrases",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_1765",
@@ -18739,7 +19132,11 @@
       "english": "What other special talents do you have besides these?",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-11-25"
+      "date_added": "2026-11-25",
+      "concepts": [
+        "sports_hobbies",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_1767",
@@ -18793,7 +19190,11 @@
       "english": "It’s colder here today than yesterday.",
       "type": "sentence",
       "concept": "weather",
-      "date_added": "2026-11-26"
+      "date_added": "2026-11-26",
+      "concepts": [
+        "weather",
+        "comparisons"
+      ]
     },
     {
       "id": "card_1773",
@@ -18802,7 +19203,11 @@
       "english": "much colder",
       "type": "word",
       "concept": "weather",
-      "date_added": "2026-11-26"
+      "date_added": "2026-11-26",
+      "concepts": [
+        "weather",
+        "comparisons"
+      ]
     },
     {
       "id": "card_1774",
@@ -18811,7 +19216,11 @@
       "english": "a little colder",
       "type": "word",
       "concept": "weather",
-      "date_added": "2026-11-26"
+      "date_added": "2026-11-26",
+      "concepts": [
+        "weather",
+        "comparisons"
+      ]
     },
     {
       "id": "card_1775",
@@ -18820,7 +19229,12 @@
       "english": "It was cold yesterday, but today is even colder for me.",
       "type": "sentence",
       "concept": "weather",
-      "date_added": "2026-11-26"
+      "date_added": "2026-11-26",
+      "concepts": [
+        "weather",
+        "comparisons",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_1776",
@@ -18874,7 +19288,11 @@
       "english": "It looks delicious.",
       "type": "sentence",
       "concept": "food",
-      "date_added": "2026-11-26"
+      "date_added": "2026-11-26",
+      "concepts": [
+        "food",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1782",
@@ -18892,7 +19310,11 @@
       "english": "This song sounds really nice.",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-11-26"
+      "date_added": "2026-11-26",
+      "concepts": [
+        "sports_hobbies",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1784",
@@ -18901,7 +19323,11 @@
       "english": "This song sounds really beautiful.",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-11-26"
+      "date_added": "2026-11-26",
+      "concepts": [
+        "sports_hobbies",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1785",
@@ -18919,7 +19345,11 @@
       "english": "This dish tastes very spicy.",
       "type": "sentence",
       "concept": "food",
-      "date_added": "2026-11-26"
+      "date_added": "2026-11-26",
+      "concepts": [
+        "food",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1787",
@@ -18964,7 +19394,11 @@
       "english": "I’ve been learning Chinese all these years.",
       "type": "sentence",
       "concept": "work_school",
-      "date_added": "2026-11-26"
+      "date_added": "2026-11-26",
+      "concepts": [
+        "work_school",
+        "ongoing_actions"
+      ]
     },
     {
       "id": "card_1792",
@@ -18973,7 +19407,11 @@
       "english": "I’ve been working all day today.",
       "type": "sentence",
       "concept": "work_school",
-      "date_added": "2026-11-26"
+      "date_added": "2026-11-26",
+      "concepts": [
+        "work_school",
+        "ongoing_actions"
+      ]
     },
     {
       "id": "card_1793",
@@ -18982,7 +19420,11 @@
       "english": "He’s been playing video games all afternoon.",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-11-26"
+      "date_added": "2026-11-26",
+      "concepts": [
+        "sports_hobbies",
+        "ongoing_actions"
+      ]
     },
     {
       "id": "card_1794",
@@ -19063,7 +19505,11 @@
       "english": "besides..., also...",
       "type": "word",
       "concept": "phrases",
-      "date_added": "2026-11-26"
+      "date_added": "2026-11-26",
+      "concepts": [
+        "phrases",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_1803",
@@ -19072,7 +19518,11 @@
       "english": "Besides liking singing, he also likes watching movies.",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-11-26"
+      "date_added": "2026-11-26",
+      "concepts": [
+        "sports_hobbies",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_1804",
@@ -19081,7 +19531,11 @@
       "english": "Besides an older sister, I also have an older brother.",
       "type": "sentence",
       "concept": "family",
-      "date_added": "2026-11-26"
+      "date_added": "2026-11-26",
+      "concepts": [
+        "family",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_1805",
@@ -19153,7 +19607,11 @@
       "english": "You speak Chinese pretty well; can you sing Chinese songs?",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-11-26"
+      "date_added": "2026-11-26",
+      "concepts": [
+        "sports_hobbies",
+        "complements_aspect"
+      ]
     },
     {
       "id": "card_1813",
@@ -19162,7 +19620,11 @@
       "english": "Yes, I sing Chinese songs fairly well.",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-11-26"
+      "date_added": "2026-11-26",
+      "concepts": [
+        "sports_hobbies",
+        "complements_aspect"
+      ]
     }
   ],
   "types": [
