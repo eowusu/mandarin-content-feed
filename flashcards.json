@@ -1,8 +1,8 @@
 {
   "feed_version": "2.0.0",
   "version": "2.0.0",
-  "total_cards": 1813,
-  "last_updated": "2026-11-26",
+  "total_cards": 1840,
+  "last_updated": "2026-11-29",
   "concepts": [
     {
       "id": "all",
@@ -2861,6 +2861,10 @@
     "树": {
       "pinyin": "shù",
       "english": "tree"
+    },
+    "孩": {
+      "pinyin": "hái",
+      "english": "child / kid"
     }
   },
   "cards": [
@@ -19625,6 +19629,272 @@
         "sports_hobbies",
         "complements_aspect"
       ]
+    },
+    {
+      "id": "card_1814",
+      "hanzi": "我前天回来的，昨天睡了很多。",
+      "pinyin": "Wǒ qiántiān huílái de, zuótiān shuì le hěn duō.",
+      "english": "I came back the day before yesterday, and I slept a lot yesterday.",
+      "type": "sentence",
+      "concept": "time",
+      "date_added": "2026-11-29"
+    },
+    {
+      "id": "card_1815",
+      "hanzi": "我这里比爸爸那里热一点。",
+      "pinyin": "Wǒ zhèlǐ bǐ bàba nàlǐ rè yìdiǎn.",
+      "english": "It’s a little warmer where I am than where my dad is.",
+      "type": "sentence",
+      "concept": "weather",
+      "date_added": "2026-11-29",
+      "concepts": [
+        "weather",
+        "comparisons"
+      ]
+    },
+    {
+      "id": "card_1816",
+      "hanzi": "我们看了一个新电影。",
+      "pinyin": "Wǒmen kàn le yí gè xīn diànyǐng.",
+      "english": "We watched a new movie.",
+      "type": "sentence",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-29"
+    },
+    {
+      "id": "card_1817",
+      "hanzi": "走路回家",
+      "pinyin": "zǒulù huíjiā",
+      "english": "to walk home",
+      "type": "word",
+      "concept": "directions",
+      "date_added": "2026-11-29"
+    },
+    {
+      "id": "card_1818",
+      "hanzi": "然后我们走路回家。",
+      "pinyin": "Ránhòu wǒmen zǒulù huíjiā.",
+      "english": "Then we walked home.",
+      "type": "sentence",
+      "concept": "directions",
+      "date_added": "2026-11-29"
+    },
+    {
+      "id": "card_1819",
+      "hanzi": "然后我们去打包饭店买了外卖。",
+      "pinyin": "Ránhòu wǒmen qù dǎbāo fàndiàn mǎi le wàimài.",
+      "english": "Then we went to a takeaway restaurant and bought takeout.",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-11-29"
+    },
+    {
+      "id": "card_1820",
+      "hanzi": "很放松的一天。",
+      "pinyin": "Hěn fàngsōng de yì tiān.",
+      "english": "A very relaxing day.",
+      "type": "sentence",
+      "concept": "time",
+      "date_added": "2026-11-29"
+    },
+    {
+      "id": "card_1821",
+      "hanzi": "你叫的外卖是辣的吗？",
+      "pinyin": "Nǐ jiào de wàimài shì là de ma?",
+      "english": "Was the food you ordered spicy?",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-11-29"
+    },
+    {
+      "id": "card_1822",
+      "hanzi": "鸡肉米饭",
+      "pinyin": "jīròu mǐfàn",
+      "english": "chicken and rice",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-11-29"
+    },
+    {
+      "id": "card_1823",
+      "hanzi": "我法语比汉语说得好一点儿。",
+      "pinyin": "Wǒ Fǎyǔ bǐ Hànyǔ shuō de hǎo yìdiǎnr.",
+      "english": "My French is a little better than my Chinese.",
+      "type": "sentence",
+      "concept": "work_school",
+      "date_added": "2026-11-29",
+      "concepts": [
+        "work_school",
+        "comparisons",
+        "complements_aspect"
+      ]
+    },
+    {
+      "id": "card_1824",
+      "hanzi": "我法语说得比汉语好一点儿。",
+      "pinyin": "Wǒ Fǎyǔ shuō de bǐ Hànyǔ hǎo yìdiǎnr.",
+      "english": "I speak French a little better than Chinese.",
+      "type": "sentence",
+      "concept": "work_school",
+      "date_added": "2026-11-29",
+      "concepts": [
+        "work_school",
+        "comparisons",
+        "complements_aspect"
+      ]
+    },
+    {
+      "id": "card_1825",
+      "hanzi": "坐",
+      "pinyin": "zuò",
+      "english": "to sit / to take (transport)",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-11-29"
+    },
+    {
+      "id": "card_1826",
+      "hanzi": "男孩儿",
+      "pinyin": "nánháir",
+      "english": "boy",
+      "type": "word",
+      "concept": "family",
+      "date_added": "2026-11-29"
+    },
+    {
+      "id": "card_1827",
+      "hanzi": "女孩儿",
+      "pinyin": "nǚháir",
+      "english": "girl",
+      "type": "word",
+      "concept": "family",
+      "date_added": "2026-11-29"
+    },
+    {
+      "id": "card_1828",
+      "hanzi": "男人",
+      "pinyin": "nánrén",
+      "english": "man",
+      "type": "word",
+      "concept": "family",
+      "date_added": "2026-11-29"
+    },
+    {
+      "id": "card_1829",
+      "hanzi": "女人",
+      "pinyin": "nǚrén",
+      "english": "woman",
+      "type": "word",
+      "concept": "family",
+      "date_added": "2026-11-29"
+    },
+    {
+      "id": "card_1830",
+      "hanzi": "那个男的汉语说得很好。",
+      "pinyin": "Nàge nán de Hànyǔ shuō de hěn hǎo.",
+      "english": "That man speaks Chinese very well.",
+      "type": "sentence",
+      "concept": "work_school",
+      "date_added": "2026-11-29",
+      "concepts": [
+        "work_school",
+        "complements_aspect"
+      ]
+    },
+    {
+      "id": "card_1831",
+      "hanzi": "她的爱好是弹钢琴。",
+      "pinyin": "Tā de àihào shì tán gāngqín.",
+      "english": "Her hobby is playing the piano.",
+      "type": "sentence",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-29"
+    },
+    {
+      "id": "card_1832",
+      "hanzi": "我很喜欢摄影。",
+      "pinyin": "Wǒ hěn xǐhuan shèyǐng.",
+      "english": "I really like photography.",
+      "type": "sentence",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-29"
+    },
+    {
+      "id": "card_1833",
+      "hanzi": "我不每天做运动，我每星期做五次。",
+      "pinyin": "Wǒ bù měitiān zuò yùndòng, wǒ měi xīngqī zuò wǔ cì.",
+      "english": "I don’t exercise every day. I exercise five times a week.",
+      "type": "sentence",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-29"
+    },
+    {
+      "id": "card_1834",
+      "hanzi": "下雨天",
+      "pinyin": "xiàyǔtiān",
+      "english": "rainy day",
+      "type": "word",
+      "concept": "weather",
+      "date_added": "2026-11-29"
+    },
+    {
+      "id": "card_1835",
+      "hanzi": "下雨天我不喜欢跑步。",
+      "pinyin": "Xiàyǔtiān wǒ bù xǐhuan pǎobù.",
+      "english": "I don’t like running on rainy days.",
+      "type": "sentence",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-29"
+    },
+    {
+      "id": "card_1836",
+      "hanzi": "你一般每个星期跑几次步？",
+      "pinyin": "Nǐ yìbān měi gè xīngqī pǎo jǐ cì bù?",
+      "english": "How many times a week do you usually go running?",
+      "type": "sentence",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-29"
+    },
+    {
+      "id": "card_1837",
+      "hanzi": "我有时候喜欢早上跑，有时候喜欢晚上跑。",
+      "pinyin": "Wǒ yǒushíhou xǐhuan zǎoshang pǎo, yǒushíhou xǐhuan wǎnshang pǎo.",
+      "english": "Sometimes I like running in the morning, and sometimes I like running in the evening.",
+      "type": "sentence",
+      "concept": "sports_hobbies",
+      "date_added": "2026-11-29"
+    },
+    {
+      "id": "card_1838",
+      "hanzi": "手机软件",
+      "pinyin": "shǒujī ruǎnjiàn",
+      "english": "mobile app / mobile software",
+      "type": "word",
+      "concept": "work_school",
+      "date_added": "2026-11-29"
+    },
+    {
+      "id": "card_1839",
+      "hanzi": "电脑软件",
+      "pinyin": "diànnǎo ruǎnjiàn",
+      "english": "computer software",
+      "type": "word",
+      "concept": "work_school",
+      "date_added": "2026-11-29"
+    },
+    {
+      "id": "card_1840",
+      "hanzi": "我喜欢做手机软件和电脑软件，不过我更喜欢做手机软件。",
+      "pinyin": "Wǒ xǐhuan zuò shǒujī ruǎnjiàn hé diànnǎo ruǎnjiàn, búguò wǒ gèng xǐhuan zuò shǒujī ruǎnjiàn.",
+      "english": "I like developing mobile apps and computer software, but I prefer developing mobile apps.",
+      "type": "sentence",
+      "concept": "work_school",
+      "date_added": "2026-11-29",
+      "concepts": [
+        "work_school",
+        "comparisons",
+        "connectors_clauses"
+      ]
     }
   ],
   "types": [
@@ -19646,6 +19916,12 @@
     }
   ],
   "dates": [
+    {
+      "id": "2026-11-29",
+      "label": "Nov 29, 2026",
+      "count": 27,
+      "description": "Takeout & relaxing day, language comparisons (比/得), boy/girl/man/woman, running frequency (跑几次步), mobile & computer software (软件)"
+    },
     {
       "id": "2026-11-26",
       "label": "Nov 26, 2026",
