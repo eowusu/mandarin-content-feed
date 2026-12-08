@@ -1,8 +1,8 @@
 {
   "feed_version": "2.0.0",
   "version": "2.0.0",
-  "total_cards": 1887,
-  "last_updated": "2026-12-02",
+  "total_cards": 1939,
+  "last_updated": "2026-12-04",
   "concepts": [
     {
       "id": "all",
@@ -2926,6 +2926,35 @@
     "港": {
       "pinyin": "gǎng",
       "english": "harbor / port (in 香港 Hong Kong)"
+    },
+    "诞": {
+      "pinyin": "dàn",
+      "english": "birth / nativity (in 圣诞节 Christmas)"
+    },
+    "城": {
+      "pinyin": "chéng",
+      "english": "city / town / wall (in 长城 the Great Wall)"
+    },
+    "莱": {
+      "pinyin": "lái",
+      "english": "phonetic in 好莱坞 (Hollywood)"
+    },
+    "坞": {
+      "pinyin": "wù",
+      "english": "dock / stronghold / phonetic in 好莱坞 (Hollywood)"
+    },
+    "莫": {
+      "pinyin": "mò",
+      "english": "do not / phonetic in 莫斯科 (Moscow)"
+    },
+    "剧": {
+      "pinyin": "jù",
+      "english": "drama / play / show (in 电视剧 TV series)"
+    },
+    "假": {
+      "pinyin": "jià / jiǎ",
+      "english": "holiday / vacation (jià); fake / false (jiǎ)",
+      "antonym": "真"
     }
   },
   "cards": [
@@ -20459,6 +20488,567 @@
         "shopping",
         "connectors_clauses"
       ]
+    },
+    {
+      "id": "card_1888",
+      "hanzi": "圣诞节",
+      "pinyin": "Shèngdànjié",
+      "english": "Christmas",
+      "type": "word",
+      "concept": "time",
+      "date_added": "2026-12-04"
+    },
+    {
+      "id": "card_1889",
+      "hanzi": "快要",
+      "pinyin": "kuàiyào",
+      "english": "about to / soon / almost",
+      "type": "word",
+      "concept": "time",
+      "date_added": "2026-12-04",
+      "concepts": [
+        "time",
+        "complements_aspect"
+      ]
+    },
+    {
+      "id": "card_1890",
+      "hanzi": "快要……了",
+      "pinyin": "kuàiyào... le",
+      "english": "about to... / going to... soon",
+      "type": "word",
+      "concept": "phrases",
+      "date_added": "2026-12-04",
+      "concepts": [
+        "phrases",
+        "complements_aspect"
+      ]
+    },
+    {
+      "id": "card_1891",
+      "hanzi": "你最近很忙是因为快要圣诞节了，对吗？",
+      "pinyin": "Nǐ zuìjìn hěn máng shì yīnwèi kuàiyào Shèngdànjié le, duì ma?",
+      "english": "You’ve been very busy lately because Christmas is coming soon, right?",
+      "type": "sentence",
+      "concept": "time",
+      "date_added": "2026-12-04",
+      "concepts": [
+        "time",
+        "connectors_clauses",
+        "complements_aspect"
+      ]
+    },
+    {
+      "id": "card_1892",
+      "hanzi": "新年",
+      "pinyin": "Xīnnián",
+      "english": "New Year",
+      "type": "word",
+      "concept": "time",
+      "date_added": "2026-12-04"
+    },
+    {
+      "id": "card_1893",
+      "hanzi": "快乐",
+      "pinyin": "kuàilè",
+      "english": "happy / joyful",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-12-04"
+    },
+    {
+      "id": "card_1894",
+      "hanzi": "到家",
+      "pinyin": "dào jiā",
+      "english": "to arrive home / get home",
+      "type": "word",
+      "concept": "directions",
+      "date_added": "2026-12-04",
+      "concepts": [
+        "directions",
+        "complements_aspect"
+      ]
+    },
+    {
+      "id": "card_1895",
+      "hanzi": "我快要到家了。",
+      "pinyin": "Wǒ kuàiyào dào jiā le.",
+      "english": "I’m almost home.",
+      "type": "sentence",
+      "concept": "directions",
+      "date_added": "2026-12-04",
+      "concepts": [
+        "directions",
+        "complements_aspect"
+      ]
+    },
+    {
+      "id": "card_1896",
+      "hanzi": "做完",
+      "pinyin": "zuòwán",
+      "english": "to finish doing",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-12-04",
+      "concepts": [
+        "verbs_adjectives",
+        "complements_aspect"
+      ]
+    },
+    {
+      "id": "card_1897",
+      "hanzi": "我快要做完了。",
+      "pinyin": "Wǒ kuàiyào zuòwán le.",
+      "english": "I’m almost finished.",
+      "type": "sentence",
+      "concept": "work_school",
+      "date_added": "2026-12-04",
+      "concepts": [
+        "work_school",
+        "complements_aspect"
+      ]
+    },
+    {
+      "id": "card_1898",
+      "hanzi": "快要下雨了。",
+      "pinyin": "Kuàiyào xiàyǔ le.",
+      "english": "It’s going to rain soon.",
+      "type": "sentence",
+      "concept": "weather",
+      "date_added": "2026-12-04",
+      "concepts": [
+        "weather",
+        "complements_aspect"
+      ]
+    },
+    {
+      "id": "card_1899",
+      "hanzi": "之前",
+      "pinyin": "zhīqián",
+      "english": "before / prior to",
+      "type": "word",
+      "concept": "time",
+      "date_added": "2026-12-04"
+    },
+    {
+      "id": "card_1900",
+      "hanzi": "我有很多工作要在圣诞节之前做完。",
+      "pinyin": "Wǒ yǒu hěn duō gōngzuò yào zài Shèngdànjié zhīqián zuòwán.",
+      "english": "I have a lot of work to finish before Christmas.",
+      "type": "sentence",
+      "concept": "work_school",
+      "date_added": "2026-12-04",
+      "concepts": [
+        "work_school",
+        "complements_aspect"
+      ]
+    },
+    {
+      "id": "card_1901",
+      "hanzi": "睡觉之前",
+      "pinyin": "shuìjiào zhīqián",
+      "english": "before going to bed",
+      "type": "word",
+      "concept": "time",
+      "date_added": "2026-12-04"
+    },
+    {
+      "id": "card_1902",
+      "hanzi": "第一次",
+      "pinyin": "dì-yī cì",
+      "english": "the first time",
+      "type": "word",
+      "concept": "numbers",
+      "date_added": "2026-12-04"
+    },
+    {
+      "id": "card_1903",
+      "hanzi": "长城",
+      "pinyin": "Chángchéng",
+      "english": "the Great Wall",
+      "type": "word",
+      "concept": "places",
+      "date_added": "2026-12-04"
+    },
+    {
+      "id": "card_1904",
+      "hanzi": "好莱坞",
+      "pinyin": "Hǎoláiwù",
+      "english": "Hollywood",
+      "type": "word",
+      "concept": "places",
+      "date_added": "2026-12-04"
+    },
+    {
+      "id": "card_1905",
+      "hanzi": "莫斯科",
+      "pinyin": "Mòsīkē",
+      "english": "Moscow",
+      "type": "word",
+      "concept": "places",
+      "date_added": "2026-12-04"
+    },
+    {
+      "id": "card_1906",
+      "hanzi": "在美国冬天吃火锅的人多吗？",
+      "pinyin": "Zài Měiguó dōngtiān chī huǒguō de rén duō ma?",
+      "english": "Are there many people in the US who eat hot pot in winter?",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-12-04"
+    },
+    {
+      "id": "card_1907",
+      "hanzi": "我觉得美国冬天很多人吃火锅。",
+      "pinyin": "Wǒ juéde Měiguó dōngtiān hěn duō rén chī huǒguō.",
+      "english": "I think many people in the US eat hot pot in winter.",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-12-04"
+    },
+    {
+      "id": "card_1908",
+      "hanzi": "但是我不知道是不是北京烤鸭。",
+      "pinyin": "Dànshì wǒ bù zhīdào shì bu shì Běijīng kǎoyā.",
+      "english": "But I’m not sure if it’s Peking duck.",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-12-04",
+      "concepts": [
+        "food",
+        "connectors_clauses"
+      ]
+    },
+    {
+      "id": "card_1909",
+      "hanzi": "包饺子",
+      "pinyin": "bāo jiǎozi",
+      "english": "to make dumplings",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-04"
+    },
+    {
+      "id": "card_1910",
+      "hanzi": "你包没包过饺子？",
+      "pinyin": "Nǐ bāo méi bāo guo jiǎozi?",
+      "english": "Have you ever made dumplings?",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-12-04",
+      "concepts": [
+        "food",
+        "complements_aspect"
+      ]
+    },
+    {
+      "id": "card_1911",
+      "hanzi": "很有意思",
+      "pinyin": "hěn yǒuyìsi",
+      "english": "very interesting / fun",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-12-04"
+    },
+    {
+      "id": "card_1912",
+      "hanzi": "没意思",
+      "pinyin": "méi yìsi",
+      "english": "boring / not interesting",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-12-04"
+    },
+    {
+      "id": "card_1913",
+      "hanzi": "电视剧",
+      "pinyin": "diànshìjù",
+      "english": "TV series / television drama",
+      "type": "word",
+      "concept": "sports_hobbies",
+      "date_added": "2026-12-04"
+    },
+    {
+      "id": "card_1914",
+      "hanzi": "这两个月",
+      "pinyin": "zhè liǎng gè yuè",
+      "english": "these two months / these past two months",
+      "type": "word",
+      "concept": "time",
+      "date_added": "2026-12-04"
+    },
+    {
+      "id": "card_1915",
+      "hanzi": "不用",
+      "pinyin": "búyòng",
+      "english": "don’t need to / don’t have to",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-12-04"
+    },
+    {
+      "id": "card_1916",
+      "hanzi": "不用很早起床。",
+      "pinyin": "Búyòng hěn zǎo qǐchuáng.",
+      "english": "You don’t have to get up very early.",
+      "type": "sentence",
+      "concept": "time",
+      "date_added": "2026-12-04"
+    },
+    {
+      "id": "card_1917",
+      "hanzi": "这首歌儿",
+      "pinyin": "zhè shǒu gēr",
+      "english": "this song",
+      "type": "word",
+      "concept": "sports_hobbies",
+      "date_added": "2026-12-04"
+    },
+    {
+      "id": "card_1918",
+      "hanzi": "你以前听过这首歌儿吗？",
+      "pinyin": "Nǐ yǐqián tīng guo zhè shǒu gēr ma?",
+      "english": "Have you heard this song before?",
+      "type": "sentence",
+      "concept": "sports_hobbies",
+      "date_added": "2026-12-04",
+      "concepts": [
+        "sports_hobbies",
+        "complements_aspect"
+      ]
+    },
+    {
+      "id": "card_1919",
+      "hanzi": "你去过上海吗？",
+      "pinyin": "Nǐ qù guo Shànghǎi ma?",
+      "english": "Have you ever been to Shanghai?",
+      "type": "sentence",
+      "concept": "places",
+      "date_added": "2026-12-04",
+      "concepts": [
+        "places",
+        "complements_aspect"
+      ]
+    },
+    {
+      "id": "card_1920",
+      "hanzi": "你去哪儿？",
+      "pinyin": "Nǐ qù nǎr?",
+      "english": "Where are you going?",
+      "type": "sentence",
+      "concept": "directions",
+      "date_added": "2026-12-04"
+    },
+    {
+      "id": "card_1921",
+      "hanzi": "我去银行。",
+      "pinyin": "Wǒ qù yínháng.",
+      "english": "I’m going to the bank.",
+      "type": "sentence",
+      "concept": "places",
+      "date_added": "2026-12-04"
+    },
+    {
+      "id": "card_1922",
+      "hanzi": "咱们一起去吃饭，怎么样？",
+      "pinyin": "Zánmen yìqǐ qù chīfàn, zěnmeyàng?",
+      "english": "How about we go eat together?",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-12-04"
+    },
+    {
+      "id": "card_1923",
+      "hanzi": "好啊！",
+      "pinyin": "Hǎo a!",
+      "english": "Sounds good! / Great!",
+      "type": "sentence",
+      "concept": "greetings",
+      "date_added": "2026-12-04"
+    },
+    {
+      "id": "card_1924",
+      "hanzi": "我吃过饺子。",
+      "pinyin": "Wǒ chī guo jiǎozi.",
+      "english": "I have eaten dumplings.",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-12-04",
+      "concepts": [
+        "food",
+        "complements_aspect"
+      ]
+    },
+    {
+      "id": "card_1925",
+      "hanzi": "我没吃过饺子。",
+      "pinyin": "Wǒ méi chī guo jiǎozi.",
+      "english": "I have never eaten dumplings.",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-12-04",
+      "concepts": [
+        "food",
+        "complements_aspect"
+      ]
+    },
+    {
+      "id": "card_1926",
+      "hanzi": "我没有吃过饺子。",
+      "pinyin": "Wǒ méiyǒu chī guo jiǎozi.",
+      "english": "I have never eaten dumplings.",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-12-04",
+      "concepts": [
+        "food",
+        "complements_aspect"
+      ]
+    },
+    {
+      "id": "card_1927",
+      "hanzi": "你吃过饺子吗？",
+      "pinyin": "Nǐ chī guo jiǎozi ma?",
+      "english": "Have you ever eaten dumplings?",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-12-04",
+      "concepts": [
+        "food",
+        "complements_aspect"
+      ]
+    },
+    {
+      "id": "card_1928",
+      "hanzi": "你吃没吃过饺子？",
+      "pinyin": "Nǐ chī méi chī guo jiǎozi?",
+      "english": "Have you ever eaten dumplings?",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-12-04",
+      "concepts": [
+        "food",
+        "complements_aspect"
+      ]
+    },
+    {
+      "id": "card_1929",
+      "hanzi": "你吃过饺子没有？",
+      "pinyin": "Nǐ chī guo jiǎozi méiyǒu?",
+      "english": "Have you ever eaten dumplings?",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-12-04",
+      "concepts": [
+        "food",
+        "complements_aspect"
+      ]
+    },
+    {
+      "id": "card_1930",
+      "hanzi": "假期",
+      "pinyin": "jiàqī",
+      "english": "holiday / vacation",
+      "type": "word",
+      "concept": "time",
+      "date_added": "2026-12-04"
+    },
+    {
+      "id": "card_1931",
+      "hanzi": "这个假期",
+      "pinyin": "zhège jiàqī",
+      "english": "this holiday / this vacation",
+      "type": "word",
+      "concept": "time",
+      "date_added": "2026-12-04"
+    },
+    {
+      "id": "card_1932",
+      "hanzi": "很多假期",
+      "pinyin": "hěn duō jiàqī",
+      "english": "many holidays",
+      "type": "word",
+      "concept": "time",
+      "date_added": "2026-12-04"
+    },
+    {
+      "id": "card_1933",
+      "hanzi": "没有假期",
+      "pinyin": "méiyǒu jiàqī",
+      "english": "no holidays / no vacation",
+      "type": "word",
+      "concept": "time",
+      "date_added": "2026-12-04"
+    },
+    {
+      "id": "card_1934",
+      "hanzi": "这个假期你想去哪儿？",
+      "pinyin": "Zhège jiàqī nǐ xiǎng qù nǎr?",
+      "english": "Where do you want to go this holiday?",
+      "type": "sentence",
+      "concept": "places",
+      "date_added": "2026-12-04"
+    },
+    {
+      "id": "card_1935",
+      "hanzi": "假期你喜欢做什么？",
+      "pinyin": "Jiàqī nǐ xǐhuan zuò shénme?",
+      "english": "What do you like to do on vacation?",
+      "type": "sentence",
+      "concept": "sports_hobbies",
+      "date_added": "2026-12-04"
+    },
+    {
+      "id": "card_1936",
+      "hanzi": "我以前去过",
+      "pinyin": "wǒ yǐqián qù guo",
+      "english": "I have been there before",
+      "type": "word",
+      "concept": "places",
+      "date_added": "2026-12-04",
+      "concepts": [
+        "places",
+        "complements_aspect"
+      ]
+    },
+    {
+      "id": "card_1937",
+      "hanzi": "我以前看过",
+      "pinyin": "wǒ yǐqián kàn guo",
+      "english": "I have seen it before",
+      "type": "word",
+      "concept": "sports_hobbies",
+      "date_added": "2026-12-04",
+      "concepts": [
+        "sports_hobbies",
+        "complements_aspect"
+      ]
+    },
+    {
+      "id": "card_1938",
+      "hanzi": "我以前听过",
+      "pinyin": "wǒ yǐqián tīng guo",
+      "english": "I have heard it before",
+      "type": "word",
+      "concept": "sports_hobbies",
+      "date_added": "2026-12-04",
+      "concepts": [
+        "sports_hobbies",
+        "complements_aspect"
+      ]
+    },
+    {
+      "id": "card_1939",
+      "hanzi": "我以前学过",
+      "pinyin": "wǒ yǐqián xué guo",
+      "english": "I have studied / learned it before",
+      "type": "word",
+      "concept": "work_school",
+      "date_added": "2026-12-04",
+      "concepts": [
+        "work_school",
+        "complements_aspect"
+      ]
     }
   ],
   "types": [
@@ -20480,6 +21070,12 @@
     }
   ],
   "dates": [
+    {
+      "id": "2026-12-04",
+      "label": "Dec 4, 2026",
+      "count": 52,
+      "description": "Imminent future (快要…了), Christmas & holidays (假期), before (之前/以前), aspect particle 过 patterns, Great Wall/Hollywood/Moscow, hot pot & dumplings"
+    },
     {
       "id": "2026-12-02",
       "label": "Dec 2, 2026",
