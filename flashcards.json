@@ -1,8 +1,8 @@
 {
   "feed_version": "2.0.0",
   "version": "2.0.0",
-  "total_cards": 1840,
-  "last_updated": "2026-11-29",
+  "total_cards": 1887,
+  "last_updated": "2026-12-02",
   "concepts": [
     {
       "id": "all",
@@ -145,6 +145,12 @@
       "id": "connectors_clauses",
       "name": "Connectors & Clauses",
       "emoji": "🔗",
+      "group": "grammar"
+    },
+    {
+      "id": "past_emphasis",
+      "name": "Past Detail (是…的)",
+      "emoji": "🔍",
       "group": "grammar"
     }
   ],
@@ -889,7 +895,8 @@
     },
     "山": {
       "pinyin": "shān",
-      "english": "mountain, hill (used in San Francisco 旧金山)"
+      "english": "mountain, hill (used in San Francisco 旧金山)",
+      "antonym": "海"
     },
     "岁": {
       "pinyin": "suì",
@@ -1382,7 +1389,8 @@
     },
     "生": {
       "pinyin": "shēng",
-      "english": "student / born"
+      "english": "student / born",
+      "antonym": "熟"
     },
     "用": {
       "pinyin": "yòng",
@@ -2451,7 +2459,8 @@
     },
     "熟": {
       "pinyin": "shú",
-      "english": "familiar / ripe / cooked"
+      "english": "familiar / ripe / cooked",
+      "antonym": "生"
     },
     "悉": {
       "pinyin": "xī",
@@ -2888,6 +2897,35 @@
     "孩": {
       "pinyin": "hái",
       "english": "child / kid"
+    },
+    "久": {
+      "pinyin": "jiǔ",
+      "english": "long time / long (duration)"
+    },
+    "海": {
+      "pinyin": "hǎi",
+      "english": "sea / ocean (in 上海 Shanghai)",
+      "antonym": "山"
+    },
+    "黎": {
+      "pinyin": "lí",
+      "english": "dawn / dark / phonetic in 巴黎 (Paris)"
+    },
+    "许": {
+      "pinyin": "xǔ",
+      "english": "to allow / perhaps (in 也许 maybe)"
+    },
+    "笼": {
+      "pinyin": "lóng",
+      "english": "steamer basket / cage (in 小笼包 soup dumplings)"
+    },
+    "煎": {
+      "pinyin": "jiān",
+      "english": "to pan-fry (in 生煎包 pan-fried pork buns)"
+    },
+    "港": {
+      "pinyin": "gǎng",
+      "english": "harbor / port (in 香港 Hong Kong)"
     }
   },
   "cards": [
@@ -12623,7 +12661,11 @@
       "english": "When did you come back?",
       "type": "sentence",
       "concept": "time",
-      "date_added": "2026-10-13"
+      "date_added": "2026-10-13",
+      "concepts": [
+        "time",
+        "past_emphasis"
+      ]
     },
     {
       "id": "card_1070",
@@ -19660,7 +19702,11 @@
       "english": "I came back the day before yesterday, and I slept a lot yesterday.",
       "type": "sentence",
       "concept": "time",
-      "date_added": "2026-11-29"
+      "date_added": "2026-11-29",
+      "concepts": [
+        "time",
+        "past_emphasis"
+      ]
     },
     {
       "id": "card_1815",
@@ -19885,7 +19931,11 @@
       "english": "Sometimes I like running in the morning, and sometimes I like running in the evening.",
       "type": "sentence",
       "concept": "sports_hobbies",
-      "date_added": "2026-11-29"
+      "date_added": "2026-11-29",
+      "concepts": [
+        "sports_hobbies",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_1838",
@@ -19918,6 +19968,497 @@
         "comparisons",
         "connectors_clauses"
       ]
+    },
+    {
+      "id": "card_1841",
+      "hanzi": "今天早上我走路去上班。",
+      "pinyin": "Jīntiān zǎoshang wǒ zǒulù qù shàngbān.",
+      "english": "I walked to work this morning.",
+      "type": "sentence",
+      "concept": "work_school",
+      "date_added": "2026-12-02"
+    },
+    {
+      "id": "card_1842",
+      "hanzi": "中饭",
+      "pinyin": "zhōngfàn",
+      "english": "lunch",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-02"
+    },
+    {
+      "id": "card_1843",
+      "hanzi": "我跟同事在公司一起吃了中饭。",
+      "pinyin": "Wǒ gēn tóngshì zài gōngsī yìqǐ chī le zhōngfàn.",
+      "english": "I had lunch with my colleagues at the office.",
+      "type": "sentence",
+      "concept": "work_school",
+      "date_added": "2026-12-02"
+    },
+    {
+      "id": "card_1844",
+      "hanzi": "吃完",
+      "pinyin": "chīwán",
+      "english": "to finish eating",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-02",
+      "concepts": [
+        "food",
+        "complements_aspect"
+      ]
+    },
+    {
+      "id": "card_1845",
+      "hanzi": "吃完饭",
+      "pinyin": "chīwán fàn",
+      "english": "finish eating a meal",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-02",
+      "concepts": [
+        "food",
+        "complements_aspect"
+      ]
+    },
+    {
+      "id": "card_1846",
+      "hanzi": "吃完饭我回去工作，然后晚上5点下班，走路回家。",
+      "pinyin": "Chīwán fàn wǒ huíqù gōngzuò, ránhòu wǎnshang wǔ diǎn xiàbān, zǒulù huíjiā.",
+      "english": "After lunch, I went back to work. Then I finished work at 5 p.m. and walked home.",
+      "type": "sentence",
+      "concept": "work_school",
+      "date_added": "2026-12-02",
+      "concepts": [
+        "work_school",
+        "complements_aspect"
+      ]
+    },
+    {
+      "id": "card_1847",
+      "hanzi": "坐下",
+      "pinyin": "zuòxia",
+      "english": "to sit down",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-12-02",
+      "concepts": [
+        "verbs_adjectives",
+        "complements_aspect"
+      ]
+    },
+    {
+      "id": "card_1848",
+      "hanzi": "我洗了澡。现在我坐下上汉语课。",
+      "pinyin": "Wǒ xǐ le zǎo. Xiànzài wǒ zuòxia shàng Hànyǔ kè.",
+      "english": "I took a shower. Now I’m sitting down and having a Chinese lesson.",
+      "type": "sentence",
+      "concept": "work_school",
+      "date_added": "2026-12-02"
+    },
+    {
+      "id": "card_1849",
+      "hanzi": "你一个星期跑几次步？",
+      "pinyin": "Nǐ yí gè xīngqī pǎo jǐ cì bù?",
+      "english": "How many times a week do you go running?",
+      "type": "sentence",
+      "concept": "sports_hobbies",
+      "date_added": "2026-12-02"
+    },
+    {
+      "id": "card_1850",
+      "hanzi": "两、三次",
+      "pinyin": "liǎng, sān cì",
+      "english": "two or three times",
+      "type": "word",
+      "concept": "numbers",
+      "date_added": "2026-12-02"
+    },
+    {
+      "id": "card_1851",
+      "hanzi": "我一个星期跑两、三次步。",
+      "pinyin": "Wǒ yí gè xīngqī pǎo liǎng, sān cì bù.",
+      "english": "I go running two or three times a week.",
+      "type": "sentence",
+      "concept": "sports_hobbies",
+      "date_added": "2026-12-02"
+    },
+    {
+      "id": "card_1852",
+      "hanzi": "有时候……，有时候……",
+      "pinyin": "yǒushíhou..., yǒushíhou...",
+      "english": "sometimes..., sometimes...",
+      "type": "word",
+      "concept": "phrases",
+      "date_added": "2026-12-02",
+      "concepts": [
+        "phrases",
+        "connectors_clauses"
+      ]
+    },
+    {
+      "id": "card_1853",
+      "hanzi": "你常常去纽约吗？",
+      "pinyin": "Nǐ chángcháng qù Niǔyuē ma?",
+      "english": "Do you often go to New York?",
+      "type": "sentence",
+      "concept": "places",
+      "date_added": "2026-12-02"
+    },
+    {
+      "id": "card_1854",
+      "hanzi": "我不常常去。",
+      "pinyin": "Wǒ bù chángcháng qù.",
+      "english": "I don’t go there very often.",
+      "type": "sentence",
+      "concept": "phrases",
+      "date_added": "2026-12-02"
+    },
+    {
+      "id": "card_1855",
+      "hanzi": "欢迎回来",
+      "pinyin": "huānyíng huílái",
+      "english": "welcome back",
+      "type": "word",
+      "concept": "greetings",
+      "date_added": "2026-12-02"
+    },
+    {
+      "id": "card_1856",
+      "hanzi": "久",
+      "pinyin": "jiǔ",
+      "english": "long (of time)",
+      "type": "word",
+      "concept": "time",
+      "date_added": "2026-12-02"
+    },
+    {
+      "id": "card_1857",
+      "hanzi": "很久",
+      "pinyin": "hěn jiǔ",
+      "english": "a very long time",
+      "type": "word",
+      "concept": "time",
+      "date_added": "2026-12-02"
+    },
+    {
+      "id": "card_1858",
+      "hanzi": "很久以前",
+      "pinyin": "hěn jiǔ yǐqián",
+      "english": "a long time ago",
+      "type": "word",
+      "concept": "time",
+      "date_added": "2026-12-02"
+    },
+    {
+      "id": "card_1859",
+      "hanzi": "好久不见",
+      "pinyin": "hǎojiǔ bú jiàn",
+      "english": "long time no see",
+      "type": "word",
+      "concept": "greetings",
+      "date_added": "2026-12-02"
+    },
+    {
+      "id": "card_1860",
+      "hanzi": "是……的",
+      "pinyin": "shì... de",
+      "english": "past-detail emphasis pattern (when, how, where, or with whom)",
+      "type": "word",
+      "concept": "phrases",
+      "date_added": "2026-12-02",
+      "concepts": [
+        "phrases",
+        "past_emphasis"
+      ]
+    },
+    {
+      "id": "card_1861",
+      "hanzi": "你是什么时候去的？",
+      "pinyin": "Nǐ shì shénme shíhou qù de?",
+      "english": "When did you go?",
+      "type": "sentence",
+      "concept": "time",
+      "date_added": "2026-12-02",
+      "concepts": [
+        "time",
+        "past_emphasis"
+      ]
+    },
+    {
+      "id": "card_1862",
+      "hanzi": "我是今年夏天去的。",
+      "pinyin": "Wǒ shì jīnnián xiàtiān qù de.",
+      "english": "I went this summer.",
+      "type": "sentence",
+      "concept": "time",
+      "date_added": "2026-12-02",
+      "concepts": [
+        "time",
+        "past_emphasis"
+      ]
+    },
+    {
+      "id": "card_1863",
+      "hanzi": "你是跟谁去的？",
+      "pinyin": "Nǐ shì gēn shéi qù de?",
+      "english": "Who did you go with?",
+      "type": "sentence",
+      "concept": "phrases",
+      "date_added": "2026-12-02",
+      "concepts": [
+        "phrases",
+        "past_emphasis"
+      ]
+    },
+    {
+      "id": "card_1864",
+      "hanzi": "我是跟老婆去的。",
+      "pinyin": "Wǒ shì gēn lǎopó qù de.",
+      "english": "I went with my wife.",
+      "type": "sentence",
+      "concept": "family",
+      "date_added": "2026-12-02",
+      "concepts": [
+        "family",
+        "past_emphasis"
+      ]
+    },
+    {
+      "id": "card_1865",
+      "hanzi": "你是怎么去的？",
+      "pinyin": "Nǐ shì zěnme qù de?",
+      "english": "How did you get there?",
+      "type": "sentence",
+      "concept": "directions",
+      "date_added": "2026-12-02",
+      "concepts": [
+        "directions",
+        "past_emphasis"
+      ]
+    },
+    {
+      "id": "card_1866",
+      "hanzi": "坐飞机",
+      "pinyin": "zuò fēijī",
+      "english": "to take a plane / fly",
+      "type": "word",
+      "concept": "directions",
+      "date_added": "2026-12-02"
+    },
+    {
+      "id": "card_1867",
+      "hanzi": "我是坐飞机去的。",
+      "pinyin": "Wǒ shì zuò fēijī qù de.",
+      "english": "I went by plane.",
+      "type": "sentence",
+      "concept": "directions",
+      "date_added": "2026-12-02",
+      "concepts": [
+        "directions",
+        "past_emphasis"
+      ]
+    },
+    {
+      "id": "card_1868",
+      "hanzi": "上海",
+      "pinyin": "Shànghǎi",
+      "english": "Shanghai",
+      "type": "word",
+      "concept": "places",
+      "date_added": "2026-12-02"
+    },
+    {
+      "id": "card_1869",
+      "hanzi": "我今年夏天去过上海。",
+      "pinyin": "Wǒ jīnnián xiàtiān qù guo Shànghǎi.",
+      "english": "I’ve been to Shanghai this summer.",
+      "type": "sentence",
+      "concept": "places",
+      "date_added": "2026-12-02",
+      "concepts": [
+        "places",
+        "complements_aspect"
+      ]
+    },
+    {
+      "id": "card_1870",
+      "hanzi": "巴黎",
+      "pinyin": "Bālí",
+      "english": "Paris",
+      "type": "word",
+      "concept": "places",
+      "date_added": "2026-12-02"
+    },
+    {
+      "id": "card_1871",
+      "hanzi": "你想跟谁一起去巴黎？",
+      "pinyin": "Nǐ xiǎng gēn shéi yìqǐ qù Bālí?",
+      "english": "Who would you like to go to Paris with?",
+      "type": "sentence",
+      "concept": "places",
+      "date_added": "2026-12-02"
+    },
+    {
+      "id": "card_1872",
+      "hanzi": "也许",
+      "pinyin": "yěxǔ",
+      "english": "maybe / perhaps",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-12-02"
+    },
+    {
+      "id": "card_1873",
+      "hanzi": "也许跟朋友，也许自己去。",
+      "pinyin": "Yěxǔ gēn péngyou, yěxǔ zìjǐ qù.",
+      "english": "Maybe with a friend, or maybe by myself.",
+      "type": "sentence",
+      "concept": "phrases",
+      "date_added": "2026-12-02",
+      "concepts": [
+        "phrases",
+        "connectors_clauses"
+      ]
+    },
+    {
+      "id": "card_1874",
+      "hanzi": "听起来很好。",
+      "pinyin": "Tīng qǐlái hěn hǎo.",
+      "english": "That sounds great.",
+      "type": "sentence",
+      "concept": "phrases",
+      "date_added": "2026-12-02",
+      "concepts": [
+        "phrases",
+        "complements_aspect"
+      ]
+    },
+    {
+      "id": "card_1875",
+      "hanzi": "十几年前",
+      "pinyin": "shí jǐ nián qián",
+      "english": "more than ten years ago",
+      "type": "word",
+      "concept": "time",
+      "date_added": "2026-12-02"
+    },
+    {
+      "id": "card_1876",
+      "hanzi": "火车",
+      "pinyin": "huǒchē",
+      "english": "train",
+      "type": "word",
+      "concept": "objects",
+      "date_added": "2026-12-02"
+    },
+    {
+      "id": "card_1877",
+      "hanzi": "坐火车",
+      "pinyin": "zuò huǒchē",
+      "english": "to take a train",
+      "type": "word",
+      "concept": "directions",
+      "date_added": "2026-12-02"
+    },
+    {
+      "id": "card_1878",
+      "hanzi": "在上海你最喜欢吃的菜是什么？",
+      "pinyin": "Zài Shànghǎi nǐ zuì xǐhuan chī de cài shì shénme?",
+      "english": "What’s your favorite dish to eat in Shanghai?",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-12-02"
+    },
+    {
+      "id": "card_1879",
+      "hanzi": "小笼包",
+      "pinyin": "xiǎolóngbāo",
+      "english": "soup dumplings (xiaolongbao)",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-02"
+    },
+    {
+      "id": "card_1880",
+      "hanzi": "上海小笼包",
+      "pinyin": "Shànghǎi xiǎolóngbāo",
+      "english": "Shanghai soup dumplings",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-02"
+    },
+    {
+      "id": "card_1881",
+      "hanzi": "生煎包",
+      "pinyin": "shēngjiānbāo",
+      "english": "pan-fried pork buns",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-02"
+    },
+    {
+      "id": "card_1882",
+      "hanzi": "上海菜",
+      "pinyin": "Shànghǎi cài",
+      "english": "Shanghainese cuisine / dishes",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-02"
+    },
+    {
+      "id": "card_1883",
+      "hanzi": "你最喜欢吃什么上海菜？",
+      "pinyin": "Nǐ zuì xǐhuan chī shénme Shànghǎi cài?",
+      "english": "What’s your favorite Shanghainese dish?",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-12-02"
+    },
+    {
+      "id": "card_1884",
+      "hanzi": "你吃过吗？",
+      "pinyin": "Nǐ chī guo ma?",
+      "english": "Have you tried it?",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-12-02",
+      "concepts": [
+        "food",
+        "complements_aspect"
+      ]
+    },
+    {
+      "id": "card_1885",
+      "hanzi": "香港",
+      "pinyin": "Xiānggǎng",
+      "english": "Hong Kong",
+      "type": "word",
+      "concept": "places",
+      "date_added": "2026-12-02"
+    },
+    {
+      "id": "card_1886",
+      "hanzi": "我家离香港很近。",
+      "pinyin": "Wǒ jiā lí Xiānggǎng hěn jìn.",
+      "english": "My home is very close to Hong Kong.",
+      "type": "sentence",
+      "concept": "directions",
+      "date_added": "2026-12-02"
+    },
+    {
+      "id": "card_1887",
+      "hanzi": "但是香港的东西太贵了。",
+      "pinyin": "Dànshì Xiānggǎng de dōngxi tài guì le.",
+      "english": "But things in Hong Kong are too expensive.",
+      "type": "sentence",
+      "concept": "shopping",
+      "date_added": "2026-12-02",
+      "concepts": [
+        "shopping",
+        "connectors_clauses"
+      ]
     }
   ],
   "types": [
@@ -19939,6 +20480,12 @@
     }
   ],
   "dates": [
+    {
+      "id": "2026-12-02",
+      "label": "Dec 2, 2026",
+      "count": 47,
+      "description": "Past-detail emphasis (是…的), long time no see (好久不见), Shanghai & Paris travel, xiaolongbao & shengjianbao, Hong Kong"
+    },
     {
       "id": "2026-11-29",
       "label": "Nov 29, 2026",
