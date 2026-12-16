@@ -1,8 +1,8 @@
 {
   "feed_version": "2.0.0",
   "version": "2.0.0",
-  "total_cards": 1939,
-  "last_updated": "2026-12-04",
+  "total_cards": 1959,
+  "last_updated": "2026-12-07",
   "concepts": [
     {
       "id": "all",
@@ -2955,6 +2955,23 @@
       "pinyin": "jià / jiǎ",
       "english": "holiday / vacation (jià); fake / false (jiǎ)",
       "antonym": "真"
+    },
+    "陪": {
+      "pinyin": "péi",
+      "english": "to accompany / keep someone company"
+    },
+    "爬": {
+      "pinyin": "pá",
+      "english": "to climb / to hike (in 爬山 go hiking)"
+    },
+    "故": {
+      "pinyin": "gù",
+      "english": "ancient / former / old (in 故宫 the Forbidden City)",
+      "antonym": "新"
+    },
+    "州": {
+      "pinyin": "zhōu",
+      "english": "prefecture / state / city suffix (in 广州 Guangzhou)"
     }
   },
   "cards": [
@@ -8272,7 +8289,11 @@
       "english": "during class / when having class",
       "type": "phrase",
       "concept": "time",
-      "date_added": "2026-09-20"
+      "date_added": "2026-09-20",
+      "concepts": [
+        "time",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_590",
@@ -8281,7 +8302,11 @@
       "english": "when... / during...",
       "type": "phrase",
       "concept": "time",
-      "date_added": "2026-09-20"
+      "date_added": "2026-09-20",
+      "concepts": [
+        "time",
+        "connectors_clauses"
+      ]
     },
     {
       "id": "card_591",
@@ -21049,6 +21074,194 @@
         "work_school",
         "complements_aspect"
       ]
+    },
+    {
+      "id": "card_1940",
+      "hanzi": "朋友",
+      "pinyin": "péngyou",
+      "english": "friend",
+      "type": "word",
+      "concept": "family",
+      "date_added": "2026-12-07"
+    },
+    {
+      "id": "card_1941",
+      "hanzi": "陪",
+      "pinyin": "péi",
+      "english": "to accompany / keep someone company",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-12-07"
+    },
+    {
+      "id": "card_1942",
+      "hanzi": "陪老婆",
+      "pinyin": "péi lǎopó",
+      "english": "to spend time with my wife / keep my wife company",
+      "type": "word",
+      "concept": "family",
+      "date_added": "2026-12-07"
+    },
+    {
+      "id": "card_1943",
+      "hanzi": "另外一个朋友",
+      "pinyin": "lìngwài yí gè péngyou",
+      "english": "another friend",
+      "type": "word",
+      "concept": "family",
+      "date_added": "2026-12-07"
+    },
+    {
+      "id": "card_1944",
+      "hanzi": "爬山",
+      "pinyin": "páshān",
+      "english": "to go hiking / climb a mountain",
+      "type": "word",
+      "concept": "sports_hobbies",
+      "date_added": "2026-12-07"
+    },
+    {
+      "id": "card_1945",
+      "hanzi": "有时间的时候我就去爬山。",
+      "pinyin": "Yǒu shíjiān de shíhou wǒ jiù qù páshān.",
+      "english": "When I have time, I go hiking.",
+      "type": "sentence",
+      "concept": "sports_hobbies",
+      "date_added": "2026-12-07",
+      "concepts": [
+        "sports_hobbies",
+        "connectors_clauses"
+      ]
+    },
+    {
+      "id": "card_1946",
+      "hanzi": "我很忙的时候就没时间爬山。",
+      "pinyin": "Wǒ hěn máng de shíhou jiù méi shíjiān páshān.",
+      "english": "When I’m busy, I don’t have time to go hiking.",
+      "type": "sentence",
+      "concept": "sports_hobbies",
+      "date_added": "2026-12-07",
+      "concepts": [
+        "sports_hobbies",
+        "connectors_clauses"
+      ]
+    },
+    {
+      "id": "card_1947",
+      "hanzi": "以后",
+      "pinyin": "yǐhòu",
+      "english": "in the future / later / after",
+      "type": "word",
+      "concept": "time",
+      "date_added": "2026-12-07"
+    },
+    {
+      "id": "card_1948",
+      "hanzi": "以后你还想去上海吗？",
+      "pinyin": "Yǐhòu nǐ hái xiǎng qù Shànghǎi ma?",
+      "english": "Would you still like to visit Shanghai in the future?",
+      "type": "sentence",
+      "concept": "places",
+      "date_added": "2026-12-07"
+    },
+    {
+      "id": "card_1949",
+      "hanzi": "故宫",
+      "pinyin": "Gùgōng",
+      "english": "the Forbidden City",
+      "type": "word",
+      "concept": "places",
+      "date_added": "2026-12-07"
+    },
+    {
+      "id": "card_1950",
+      "hanzi": "你工作的地方离你家远吗？",
+      "pinyin": "Nǐ gōngzuò de dìfāng lí nǐ jiā yuǎn ma?",
+      "english": "Is your workplace far from your home?",
+      "type": "sentence",
+      "concept": "directions",
+      "date_added": "2026-12-07"
+    },
+    {
+      "id": "card_1951",
+      "hanzi": "怎么走",
+      "pinyin": "zěnme zǒu",
+      "english": "how to get there / which way to go",
+      "type": "word",
+      "concept": "directions",
+      "date_added": "2026-12-07"
+    },
+    {
+      "id": "card_1952",
+      "hanzi": "请问怎么走？",
+      "pinyin": "Qǐngwèn zěnme zǒu?",
+      "english": "Excuse me, how do I get there?",
+      "type": "sentence",
+      "concept": "directions",
+      "date_added": "2026-12-07"
+    },
+    {
+      "id": "card_1953",
+      "hanzi": "一直往前走。",
+      "pinyin": "Yìzhí wǎng qián zǒu.",
+      "english": "Go straight ahead.",
+      "type": "sentence",
+      "concept": "directions",
+      "date_added": "2026-12-07"
+    },
+    {
+      "id": "card_1954",
+      "hanzi": "感恩节假期",
+      "pinyin": "Gǎn'ēnjié jiàqī",
+      "english": "Thanksgiving break",
+      "type": "word",
+      "concept": "time",
+      "date_added": "2026-12-07"
+    },
+    {
+      "id": "card_1955",
+      "hanzi": "圣诞节假期",
+      "pinyin": "Shèngdànjié jiàqī",
+      "english": "Christmas break",
+      "type": "word",
+      "concept": "time",
+      "date_added": "2026-12-07"
+    },
+    {
+      "id": "card_1956",
+      "hanzi": "新年假期",
+      "pinyin": "Xīnnián jiàqī",
+      "english": "New Year’s holiday",
+      "type": "word",
+      "concept": "time",
+      "date_added": "2026-12-07"
+    },
+    {
+      "id": "card_1957",
+      "hanzi": "西安",
+      "pinyin": "Xī'ān",
+      "english": "Xi’an",
+      "type": "word",
+      "concept": "places",
+      "date_added": "2026-12-07"
+    },
+    {
+      "id": "card_1958",
+      "hanzi": "北京",
+      "pinyin": "Běijīng",
+      "english": "Beijing",
+      "type": "word",
+      "concept": "places",
+      "date_added": "2026-12-07"
+    },
+    {
+      "id": "card_1959",
+      "hanzi": "广州",
+      "pinyin": "Guǎngzhōu",
+      "english": "Guangzhou",
+      "type": "word",
+      "concept": "places",
+      "date_added": "2026-12-07"
     }
   ],
   "types": [
@@ -21070,6 +21283,12 @@
     }
   ],
   "dates": [
+    {
+      "id": "2026-12-07",
+      "label": "Dec 7, 2026",
+      "count": 20,
+      "description": "Keeping company (陪), hiking (爬山), when clauses (…的时候…就…), Forbidden City & Chinese cities (西安/北京/广州), holiday breaks"
+    },
     {
       "id": "2026-12-04",
       "label": "Dec 4, 2026",
