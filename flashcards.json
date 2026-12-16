@@ -1,8 +1,8 @@
 {
   "feed_version": "2.0.0",
   "version": "2.0.0",
-  "total_cards": 1959,
-  "last_updated": "2026-12-07",
+  "total_cards": 2005,
+  "last_updated": "2026-12-09",
   "concepts": [
     {
       "id": "all",
@@ -1537,7 +1537,8 @@
     },
     "给": {
       "pinyin": "gěi",
-      "english": "to give / to / for"
+      "english": "to give / to / for",
+      "antonym": "受"
     },
     "罐": {
       "pinyin": "guàn",
@@ -2972,6 +2973,27 @@
     "州": {
       "pinyin": "zhōu",
       "english": "prefecture / state / city suffix (in 广州 Guangzhou)"
+    },
+    "受": {
+      "pinyin": "shòu",
+      "english": "to receive / to accept / to endure",
+      "antonym": "给"
+    },
+    "剩": {
+      "pinyin": "shèng",
+      "english": "leftover / remaining / surplus"
+    },
+    "频": {
+      "pinyin": "pín",
+      "english": "frequency / repeatedly / video (in 视频)"
+    },
+    "椒": {
+      "pinyin": "jiāo",
+      "english": "pepper / chili / spice"
+    },
+    "订": {
+      "pinyin": "dìng",
+      "english": "to order / to book / to reserve"
     }
   },
   "cards": [
@@ -21262,6 +21284,441 @@
       "type": "word",
       "concept": "places",
       "date_added": "2026-12-07"
+    },
+    {
+      "id": "card_1960",
+      "hanzi": "因为圣诞节以前有很多工作，所以我很忙。",
+      "pinyin": "Yīnwèi Shèngdànjié yǐqián yǒu hěn duō gōngzuò, suǒyǐ wǒ hěn máng.",
+      "english": "I'm very busy because I have a lot of work to do before Christmas.",
+      "type": "sentence",
+      "concept": "work_school",
+      "concepts": [
+        "work_school",
+        "connectors_clauses"
+      ],
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1961",
+      "hanzi": "休假",
+      "pinyin": "xiūjià",
+      "english": "to take time off / go on vacation / take leave",
+      "type": "word",
+      "concept": "work_school",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1962",
+      "hanzi": "因为圣诞节我要休假，所以很多工作要在圣诞节以前做完。",
+      "pinyin": "Yīnwèi Shèngdànjié wǒ yào xiūjià, suǒyǐ hěn duō gōngzuò yào zài Shèngdànjié yǐqián zuòwán.",
+      "english": "I'm taking time off for Christmas, so I need to finish a lot of work before Christmas.",
+      "type": "sentence",
+      "concept": "work_school",
+      "concepts": [
+        "work_school",
+        "connectors_clauses",
+        "complements_aspect"
+      ],
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1963",
+      "hanzi": "圣诞节你休几天？",
+      "pinyin": "Shèngdànjié nǐ xiū jǐ tiān?",
+      "english": "How many days off do you have for Christmas?",
+      "type": "sentence",
+      "concept": "time",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1964",
+      "hanzi": "前一周",
+      "pinyin": "qián yì zhōu",
+      "english": "the week before",
+      "type": "word",
+      "concept": "time",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1965",
+      "hanzi": "半天",
+      "pinyin": "bàntiān",
+      "english": "half a day",
+      "type": "word",
+      "concept": "time",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1966",
+      "hanzi": "上半天班",
+      "pinyin": "shàng bàntiān bān",
+      "english": "to work a half day",
+      "type": "word",
+      "concept": "work_school",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1967",
+      "hanzi": "我休五天，不过圣诞节的前一周，我每天只上半天班。",
+      "pinyin": "Wǒ xiū wǔ tiān, búguò Shèngdànjié de qián yì zhōu, wǒ měitiān zhǐ shàng bàntiān bān.",
+      "english": "I have five days off, but I only work half days during the week before Christmas.",
+      "type": "sentence",
+      "concept": "work_school",
+      "concepts": [
+        "work_school",
+        "connectors_clauses"
+      ],
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1968",
+      "hanzi": "一般我在公司工作，但是快圣诞节的时候我在家工作。",
+      "pinyin": "Yìbān wǒ zài gōngsī gōngzuò, dànshì kuài Shèngdànjié de shíhou wǒ zài jiā gōngzuò.",
+      "english": "I usually work at the office, but I work from home when Christmas is approaching.",
+      "type": "sentence",
+      "concept": "work_school",
+      "concepts": [
+        "work_school",
+        "connectors_clauses"
+      ],
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1969",
+      "hanzi": "圣诞树",
+      "pinyin": "Shèngdànshù",
+      "english": "Christmas tree",
+      "type": "word",
+      "concept": "objects",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1970",
+      "hanzi": "我不常常打乒乓球。",
+      "pinyin": "Wǒ bù chángcháng dǎ pīngpāngqiú.",
+      "english": "I don't play table tennis very often.",
+      "type": "sentence",
+      "concept": "sports_hobbies",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1971",
+      "hanzi": "演唱会",
+      "pinyin": "yǎnchànghuì",
+      "english": "concert (vocal)",
+      "type": "word",
+      "concept": "sports_hobbies",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1972",
+      "hanzi": "你看过她的演唱会吗？",
+      "pinyin": "Nǐ kàn guo tā de yǎnchànghuì ma?",
+      "english": "Have you ever been to her concert?",
+      "type": "sentence",
+      "concept": "sports_hobbies",
+      "concepts": [
+        "sports_hobbies",
+        "complements_aspect"
+      ],
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1973",
+      "hanzi": "过山车",
+      "pinyin": "guòshānchē",
+      "english": "roller coaster",
+      "type": "word",
+      "concept": "sports_hobbies",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1974",
+      "hanzi": "坐过山车",
+      "pinyin": "zuò guòshānchē",
+      "english": "to ride a roller coaster",
+      "type": "word",
+      "concept": "sports_hobbies",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1975",
+      "hanzi": "自然",
+      "pinyin": "zìrán",
+      "english": "nature / natural",
+      "type": "word",
+      "concept": "places",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1976",
+      "hanzi": "大自然",
+      "pinyin": "dàzìrán",
+      "english": "nature / Mother Nature",
+      "type": "word",
+      "concept": "places",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1977",
+      "hanzi": "旧金山有很多不同国家的人。",
+      "pinyin": "Jiùjīnshān yǒu hěn duō bùtóng guójiā de rén.",
+      "english": "There are people from many different countries in San Francisco.",
+      "type": "sentence",
+      "concept": "places",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1978",
+      "hanzi": "墨西哥菜",
+      "pinyin": "Mòxīgē cài",
+      "english": "Mexican food",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1979",
+      "hanzi": "受欢迎",
+      "pinyin": "shòu huānyíng",
+      "english": "popular / well-received",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1980",
+      "hanzi": "墨西哥菜在美国很受欢迎。",
+      "pinyin": "Mòxīgē cài zài Měiguó hěn shòu huānyíng.",
+      "english": "Mexican food is very popular in the US.",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1981",
+      "hanzi": "间",
+      "pinyin": "jiān",
+      "english": "measure word for rooms",
+      "type": "word",
+      "concept": "numbers",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1982",
+      "hanzi": "一间房",
+      "pinyin": "yì jiān fáng",
+      "english": "one room",
+      "type": "word",
+      "concept": "places",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1983",
+      "hanzi": "剩菜",
+      "pinyin": "shèngcài",
+      "english": "leftovers / leftover food",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1984",
+      "hanzi": "吃昨天的剩菜。",
+      "pinyin": "Chī zuótiān de shèngcài.",
+      "english": "Eat yesterday's leftovers.",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1985",
+      "hanzi": "视频",
+      "pinyin": "shìpín",
+      "english": "video",
+      "type": "word",
+      "concept": "objects",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1986",
+      "hanzi": "视频聊天",
+      "pinyin": "shìpín liáotiān",
+      "english": "video chat / video call",
+      "type": "word",
+      "concept": "phrases",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1987",
+      "hanzi": "跟朋友视频聊天。",
+      "pinyin": "Gēn péngyou shìpín liáotiān.",
+      "english": "Have a video call with a friend.",
+      "type": "sentence",
+      "concept": "phrases",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1988",
+      "hanzi": "说话",
+      "pinyin": "shuōhuà",
+      "english": "to speak / to talk",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1989",
+      "hanzi": "我每星期上网学习三次汉语。",
+      "pinyin": "Wǒ měi xīngqī shàngwǎng xuéxí sān cì Hànyǔ.",
+      "english": "I study Chinese online three times a week.",
+      "type": "sentence",
+      "concept": "work_school",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1990",
+      "hanzi": "辣椒",
+      "pinyin": "làjiāo",
+      "english": "chili pepper",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1991",
+      "hanzi": "我上网看看。",
+      "pinyin": "Wǒ shàngwǎng kànkan.",
+      "english": "Let me check it online.",
+      "type": "sentence",
+      "concept": "phrases",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1992",
+      "hanzi": "订",
+      "pinyin": "dìng",
+      "english": "to order / to book / to reserve",
+      "type": "word",
+      "concept": "shopping",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1993",
+      "hanzi": "订房间",
+      "pinyin": "dìng fángjiān",
+      "english": "to book a room",
+      "type": "word",
+      "concept": "places",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1994",
+      "hanzi": "订比萨",
+      "pinyin": "dìng bǐsà",
+      "english": "to order pizza",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1995",
+      "hanzi": "订外卖",
+      "pinyin": "dìng wàimài",
+      "english": "to order takeout",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1996",
+      "hanzi": "咱们订外卖吧。",
+      "pinyin": "Zánmen dìng wàimài ba.",
+      "english": "Let's order takeout.",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1997",
+      "hanzi": "每天上网",
+      "pinyin": "měitiān shàngwǎng",
+      "english": "go online every day",
+      "type": "word",
+      "concept": "sports_hobbies",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1998",
+      "hanzi": "上网看电影",
+      "pinyin": "shàngwǎng kàn diànyǐng",
+      "english": "watch movies online",
+      "type": "word",
+      "concept": "sports_hobbies",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_1999",
+      "hanzi": "上网订外卖",
+      "pinyin": "shàngwǎng dìng wàimài",
+      "english": "order takeout online",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_2000",
+      "hanzi": "一家饭店",
+      "pinyin": "yì jiā fàndiàn",
+      "english": "a restaurant / a hotel (measure word 家)",
+      "type": "word",
+      "concept": "places",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_2001",
+      "hanzi": "北京菜",
+      "pinyin": "Běijīng cài",
+      "english": "Beijing cuisine",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_2002",
+      "hanzi": "这个菜",
+      "pinyin": "zhège cài",
+      "english": "this dish",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_2003",
+      "hanzi": "非常辣",
+      "pinyin": "fēicháng là",
+      "english": "very spicy / extremely spicy",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_2004",
+      "hanzi": "喜欢吃辣",
+      "pinyin": "xǐhuan chī là",
+      "english": "like eating spicy food",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_2005",
+      "hanzi": "辣的菜",
+      "pinyin": "là de cài",
+      "english": "spicy dish / spicy food",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-09"
     }
   ],
   "types": [
@@ -21283,6 +21740,12 @@
     }
   ],
   "dates": [
+    {
+      "id": "2026-12-09",
+      "label": "Dec 9, 2026",
+      "count": 46,
+      "description": "Christmas time off (休假), ordering online (上网/订外卖), roller coasters & nature, leftovers, video chat (视频聊天), chili peppers (辣椒)"
+    },
     {
       "id": "2026-12-07",
       "label": "Dec 7, 2026",
