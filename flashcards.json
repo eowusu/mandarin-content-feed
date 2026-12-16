@@ -1,8 +1,8 @@
 {
   "feed_version": "2.0.0",
   "version": "2.0.0",
-  "total_cards": 2051,
-  "last_updated": "2026-12-10",
+  "total_cards": 2102,
+  "last_updated": "2026-12-14",
   "concepts": [
     {
       "id": "all",
@@ -151,6 +151,12 @@
       "id": "past_emphasis",
       "name": "Past Detail (是…的)",
       "emoji": "🔍",
+      "group": "grammar"
+    },
+    {
+      "id": "ba_construction",
+      "name": "Disposal (把)",
+      "emoji": "🫳",
       "group": "grammar"
     }
   ],
@@ -1920,7 +1926,8 @@
     },
     "香": {
       "pinyin": "xiāng",
-      "english": "fragrant / sweet-smelling / appetizing"
+      "english": "fragrant / sweet-smelling / appetizing",
+      "antonym": "臭"
     },
     "马": {
       "pinyin": "mǎ",
@@ -3053,6 +3060,41 @@
       "pinyin": "dàn",
       "english": "bland / mild / light (flavor or color)",
       "antonym": "咸"
+    },
+    "门": {
+      "pinyin": "mén",
+      "english": "door / gate / doorway"
+    },
+    "送": {
+      "pinyin": "sòng",
+      "english": "to deliver / to give (a gift) / to see off",
+      "antonym": "接"
+    },
+    "接": {
+      "pinyin": "jiē",
+      "english": "to receive / to pick up / to meet",
+      "antonym": "送"
+    },
+    "臭": {
+      "pinyin": "chòu",
+      "english": "stinky / smelly / foul",
+      "antonym": "香"
+    },
+    "派": {
+      "pinyin": "pài",
+      "english": "to send / faction / party (in 派对)"
+    },
+    "把": {
+      "pinyin": "bǎ",
+      "english": "to hold / disposal marker (S+把+O+V) / measure word for things with handles"
+    },
+    "惊": {
+      "pinyin": "jīng",
+      "english": "startled / surprised / shocked"
+    },
+    "极": {
+      "pinyin": "jí",
+      "english": "extreme / pole / utmost (in 太极 Tai Chi)"
     }
   },
   "cards": [
@@ -22224,6 +22266,498 @@
       "type": "word",
       "concept": "food",
       "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2052",
+      "hanzi": "我大部分时间住在美国，有一、两个月住在加拿大。",
+      "pinyin": "Wǒ dàbùfen shíjiān zhù zài Měiguó, yǒu yī, liǎng ge yuè zhù zài Jiānádà.",
+      "english": "I live in the US most of the time, and in Canada for one or two months.",
+      "type": "sentence",
+      "concept": "places",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2053",
+      "hanzi": "还要",
+      "pinyin": "hái yào",
+      "english": "still need to / still want to",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2054",
+      "hanzi": "我还要工作一、两天。",
+      "pinyin": "Wǒ hái yào gōngzuò yī, liǎng tiān.",
+      "english": "I still need to work for one or two more days.",
+      "type": "sentence",
+      "concept": "work_school",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2055",
+      "hanzi": "我还要工作几天。",
+      "pinyin": "Wǒ hái yào gōngzuò jǐ tiān.",
+      "english": "I still need to work for a few more days.",
+      "type": "sentence",
+      "concept": "work_school",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2056",
+      "hanzi": "圣诞节礼物",
+      "pinyin": "Shèngdànjié lǐwù",
+      "english": "Christmas gift / Christmas present",
+      "type": "word",
+      "concept": "objects",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2057",
+      "hanzi": "我前几天买了一些圣诞节礼物。",
+      "pinyin": "Wǒ qián jǐ tiān mǎi le yìxiē Shèngdànjié lǐwù.",
+      "english": "I bought some Christmas gifts a few days ago.",
+      "type": "sentence",
+      "concept": "shopping",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2058",
+      "hanzi": "里面",
+      "pinyin": "lǐmiàn",
+      "english": "inside",
+      "type": "word",
+      "concept": "directions",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2059",
+      "hanzi": "家里",
+      "pinyin": "jiālǐ",
+      "english": "at home / inside the house",
+      "type": "word",
+      "concept": "places",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2060",
+      "hanzi": "我觉得今年天气很奇怪。",
+      "pinyin": "Wǒ juéde jīnnián tiānqì hěn qíguài.",
+      "english": "I think the weather is really strange this year.",
+      "type": "sentence",
+      "concept": "weather",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2061",
+      "hanzi": "我今天一整天没出去。",
+      "pinyin": "Wǒ jīntiān yì zhěng tiān méi chūqù.",
+      "english": "I didn't go out the whole day today.",
+      "type": "sentence",
+      "concept": "phrases",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2062",
+      "hanzi": "出门",
+      "pinyin": "chūmén",
+      "english": "to go out / leave home",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2063",
+      "hanzi": "今天天气不太好。",
+      "pinyin": "Jīntiān tiānqì bú tài hǎo.",
+      "english": "Today's weather is not very good.",
+      "type": "sentence",
+      "concept": "weather",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2064",
+      "hanzi": "味道很好",
+      "pinyin": "wèidào hěn hǎo",
+      "english": "tastes very good / great flavor",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2065",
+      "hanzi": "味道不好",
+      "pinyin": "wèidào bù hǎo",
+      "english": "doesn't taste good / bad flavor",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2066",
+      "hanzi": "香",
+      "pinyin": "xiāng",
+      "english": "fragrant / smells good / delicious",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2067",
+      "hanzi": "这个味道很香。",
+      "pinyin": "Zhège wèidào hěn xiāng.",
+      "english": "It smells really good.",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2068",
+      "hanzi": "香水",
+      "pinyin": "xiāngshuǐ",
+      "english": "perfume / cologne",
+      "type": "word",
+      "concept": "objects",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2069",
+      "hanzi": "不太油",
+      "pinyin": "bú tài yóu",
+      "english": "not that oily / not too greasy",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2070",
+      "hanzi": "我觉得我知道怎么做。",
+      "pinyin": "Wǒ juéde wǒ zhīdào zěnme zuò.",
+      "english": "I think I know how to make it.",
+      "type": "sentence",
+      "concept": "phrases",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2071",
+      "hanzi": "我们一般不做饭。",
+      "pinyin": "Wǒmen yìbān bú zuòfàn.",
+      "english": "We usually don't cook.",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2072",
+      "hanzi": "我们大部分时间不在家做饭。",
+      "pinyin": "Wǒmen dàbùfen shíjiān bú zài jiā zuòfàn.",
+      "english": "Most of the time we don't cook at home.",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2073",
+      "hanzi": "鲜花",
+      "pinyin": "xiānhuā",
+      "english": "fresh flowers",
+      "type": "word",
+      "concept": "objects",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2074",
+      "hanzi": "送礼物",
+      "pinyin": "sòng lǐwù",
+      "english": "to give a gift",
+      "type": "word",
+      "concept": "phrases",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2075",
+      "hanzi": "我常常送老婆鲜花。",
+      "pinyin": "Wǒ chángcháng sòng lǎopó xiānhuā.",
+      "english": "I often give my wife fresh flowers.",
+      "type": "sentence",
+      "concept": "family",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2076",
+      "hanzi": "我常常送鲜花给老婆。",
+      "pinyin": "Wǒ chángcháng sòng xiānhuā gěi lǎopó.",
+      "english": "I often give fresh flowers to my wife.",
+      "type": "sentence",
+      "concept": "family",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2077",
+      "hanzi": "生气",
+      "pinyin": "shēngqì",
+      "english": "angry / mad / upset",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2078",
+      "hanzi": "如果老婆生气了，你要做什么？",
+      "pinyin": "Rúguǒ lǎopó shēngqì le, nǐ yào zuò shénme?",
+      "english": "If your wife gets mad, what should you do?",
+      "type": "sentence",
+      "concept": "family",
+      "concepts": [
+        "family",
+        "connectors_clauses"
+      ],
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2079",
+      "hanzi": "派对",
+      "pinyin": "pàiduì",
+      "english": "party",
+      "type": "word",
+      "concept": "sports_hobbies",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2080",
+      "hanzi": "圣诞节派对",
+      "pinyin": "Shèngdànjié pàiduì",
+      "english": "Christmas party",
+      "type": "word",
+      "concept": "sports_hobbies",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2081",
+      "hanzi": "有很多礼物",
+      "pinyin": "yǒu hěn duō lǐwù",
+      "english": "there are many gifts",
+      "type": "word",
+      "concept": "objects",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2082",
+      "hanzi": "包礼物",
+      "pinyin": "bāo lǐwù",
+      "english": "to wrap gifts",
+      "type": "word",
+      "concept": "objects",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2083",
+      "hanzi": "带回家",
+      "pinyin": "dài huí jiā",
+      "english": "to bring / take home",
+      "type": "word",
+      "concept": "phrases",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2084",
+      "hanzi": "睡了很多",
+      "pinyin": "shuì le hěn duō",
+      "english": "slept a lot",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2085",
+      "hanzi": "把",
+      "pinyin": "bǎ",
+      "english": "disposal marker placing object before verb (S + 把 + O + V)",
+      "type": "word",
+      "concept": "phrases",
+      "concepts": [
+        "phrases",
+        "ba_construction"
+      ],
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2086",
+      "hanzi": "我把礼物包好。",
+      "pinyin": "Wǒ bǎ lǐwù bāohǎo.",
+      "english": "I wrap the gift up.",
+      "type": "sentence",
+      "concept": "objects",
+      "concepts": [
+        "objects",
+        "ba_construction",
+        "complements_aspect"
+      ],
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2087",
+      "hanzi": "我把礼物带回家。",
+      "pinyin": "Wǒ bǎ lǐwù dài huí jiā.",
+      "english": "I take the gift home.",
+      "type": "sentence",
+      "concept": "objects",
+      "concepts": [
+        "objects",
+        "ba_construction"
+      ],
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2088",
+      "hanzi": "包得很好",
+      "pinyin": "bāo de hěn hǎo",
+      "english": "wrapped very well",
+      "type": "word",
+      "concept": "phrases",
+      "concepts": [
+        "phrases",
+        "complements_aspect"
+      ],
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2089",
+      "hanzi": "惊喜",
+      "pinyin": "jīngxǐ",
+      "english": "surprise / pleasant surprise",
+      "type": "word",
+      "concept": "phrases",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2090",
+      "hanzi": "我想给她惊喜。",
+      "pinyin": "Wǒ xiǎng gěi tā jīngxǐ.",
+      "english": "I want to surprise her.",
+      "type": "sentence",
+      "concept": "family",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2091",
+      "hanzi": "大部分时间我在家里做咖啡。",
+      "pinyin": "Dàbùfen shíjiān wǒ zài jiālǐ zuò kāfēi.",
+      "english": "Most of the time I make coffee at home.",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2092",
+      "hanzi": "太极",
+      "pinyin": "tàijí",
+      "english": "Tai Chi (Taiji)",
+      "type": "word",
+      "concept": "sports_hobbies",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2093",
+      "hanzi": "打太极",
+      "pinyin": "dǎ tàijí",
+      "english": "to practice Tai Chi",
+      "type": "word",
+      "concept": "sports_hobbies",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2094",
+      "hanzi": "这个菜味道怎么样？",
+      "pinyin": "Zhège cài wèidào zěnmeyàng?",
+      "english": "How does this dish taste?",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2095",
+      "hanzi": "味道怎么样？",
+      "pinyin": "Wèidào zěnmeyàng?",
+      "english": "How does it taste?",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2096",
+      "hanzi": "可以试试。",
+      "pinyin": "Kěyǐ shìshi.",
+      "english": "We can give it a try.",
+      "type": "sentence",
+      "concept": "phrases",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2097",
+      "hanzi": "送",
+      "pinyin": "sòng",
+      "english": "to deliver / to give (as a gift) / to see off",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2098",
+      "hanzi": "他个子高不高？",
+      "pinyin": "Tā gèzi gāo bù gāo?",
+      "english": "Is he tall?",
+      "type": "sentence",
+      "concept": "body_appearance",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2099",
+      "hanzi": "他个子特别高。",
+      "pinyin": "Tā gèzi tèbié gāo.",
+      "english": "He is particularly tall.",
+      "type": "sentence",
+      "concept": "body_appearance",
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2100",
+      "hanzi": "走得慢",
+      "pinyin": "zǒu de màn",
+      "english": "walk slowly",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "concepts": [
+        "verbs_adjectives",
+        "complements_aspect"
+      ],
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2101",
+      "hanzi": "说得慢",
+      "pinyin": "shuō de màn",
+      "english": "speak slowly",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "concepts": [
+        "verbs_adjectives",
+        "complements_aspect"
+      ],
+      "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2102",
+      "hanzi": "送得慢",
+      "pinyin": "sòng de màn",
+      "english": "deliver slowly",
+      "type": "word",
+      "concept": "shopping",
+      "concepts": [
+        "shopping",
+        "complements_aspect"
+      ],
+      "date_added": "2026-12-14"
     }
   ],
   "types": [
@@ -22245,6 +22779,12 @@
     }
   ],
   "dates": [
+    {
+      "id": "2026-12-14",
+      "label": "Dec 14, 2026",
+      "count": 51,
+      "description": "Disposal 把 construction (把礼物包好/带回家), gifts & flowers (鲜花/惊喜/派对), fragrance & perfume (香水), delivery & degree complements (送得慢), Tai Chi (打太极)"
+    },
     {
       "id": "2026-12-10",
       "label": "Dec 10, 2026",
