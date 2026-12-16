@@ -1,3 +1,8 @@
 __pycache__/
 *.py[cod]
 .DS_Store
+
+# Never commit proprietary slide decks or PDFs to the public feed
+slides/
+*.pdf
+*.pptx
