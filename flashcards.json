@@ -1,8 +1,8 @@
 {
   "feed_version": "2.0.0",
   "version": "2.0.0",
-  "total_cards": 2005,
-  "last_updated": "2026-12-09",
+  "total_cards": 2051,
+  "last_updated": "2026-12-10",
   "concepts": [
     {
       "id": "all",
@@ -941,7 +941,8 @@
     },
     "常": {
       "pinyin": "cháng",
-      "english": "common / regular / frequent (as in 常见, 经常)"
+      "english": "common / regular / frequent (as in 常见, 经常)",
+      "antonym": "奇"
     },
     "干": {
       "pinyin": "gān",
@@ -1873,7 +1874,8 @@
     },
     "零": {
       "pinyin": "líng",
-      "english": "zero"
+      "english": "zero",
+      "antonym": "整"
     },
     "面": {
       "pinyin": "miàn",
@@ -2994,6 +2996,63 @@
     "订": {
       "pinyin": "dìng",
       "english": "to order / to book / to reserve"
+    },
+    "整": {
+      "pinyin": "zhěng",
+      "english": "whole / entire / complete",
+      "antonym": "零"
+    },
+    "奇": {
+      "pinyin": "qí",
+      "english": "strange / odd / unusual",
+      "antonym": "常"
+    },
+    "怪": {
+      "pinyin": "guài",
+      "english": "strange / weird / to blame"
+    },
+    "味": {
+      "pinyin": "wèi",
+      "english": "taste / flavor / smell"
+    },
+    "酸": {
+      "pinyin": "suān",
+      "english": "sour / tart / sore",
+      "antonym": "甜"
+    },
+    "甜": {
+      "pinyin": "tián",
+      "english": "sweet",
+      "antonym": "苦"
+    },
+    "苦": {
+      "pinyin": "kǔ",
+      "english": "bitter / hardship",
+      "antonym": "甜"
+    },
+    "咸": {
+      "pinyin": "xián",
+      "english": "salty / salted",
+      "antonym": "淡"
+    },
+    "鲜": {
+      "pinyin": "xiān",
+      "english": "fresh / savory / umami",
+      "antonym": "腥"
+    },
+    "腥": {
+      "pinyin": "xīng",
+      "english": "fishy / raw meat smell",
+      "antonym": "鲜"
+    },
+    "腻": {
+      "pinyin": "nì",
+      "english": "greasy / oily / tired of"
+    },
+    "淡": {
+      "pinyin": "dàn",
+      "english": "bland / mild / light (flavor or color)",
+      "antonym": "咸"
     }
   },
   "cards": [
@@ -21719,6 +21778,452 @@
       "type": "word",
       "concept": "food",
       "date_added": "2026-12-09"
+    },
+    {
+      "id": "card_2006",
+      "hanzi": "我还要再忙几天。",
+      "pinyin": "Wǒ hái yào zài máng jǐ tiān.",
+      "english": "I still have a few more busy days ahead.",
+      "type": "sentence",
+      "concept": "work_school",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2007",
+      "hanzi": "今天只有8度。",
+      "pinyin": "Jīntiān zhǐ yǒu bā dù.",
+      "english": "It's only 8 degrees today.",
+      "type": "sentence",
+      "concept": "weather",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2008",
+      "hanzi": "下了一整晚的雨。",
+      "pinyin": "Xià le yì zhěng wǎn de yǔ.",
+      "english": "It rained all night.",
+      "type": "sentence",
+      "concept": "weather",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2009",
+      "hanzi": "整晚",
+      "pinyin": "zhěngwǎn",
+      "english": "all night / the whole night",
+      "type": "word",
+      "concept": "time",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2010",
+      "hanzi": "一整天",
+      "pinyin": "yì zhěng tiān",
+      "english": "all day / the whole day",
+      "type": "word",
+      "concept": "time",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2011",
+      "hanzi": "前几天",
+      "pinyin": "qián jǐ tiān",
+      "english": "a few days ago",
+      "type": "word",
+      "concept": "time",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2012",
+      "hanzi": "在中国北方冬天很冷，前几天北京下雪了。",
+      "pinyin": "Zài Zhōngguó běifāng dōngtiān hěn lěng, qián jǐ tiān Běijīng xiàxuě le.",
+      "english": "Winters are very cold in northern China. It snowed in Beijing a few days ago.",
+      "type": "sentence",
+      "concept": "weather",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2013",
+      "hanzi": "几个月前",
+      "pinyin": "jǐ ge yuè qián",
+      "english": "a few months ago",
+      "type": "word",
+      "concept": "time",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2014",
+      "hanzi": "外面很冷，家里很暖和。",
+      "pinyin": "Wàimiàn hěn lěng, jiālǐ hěn nuǎnhuo.",
+      "english": "It's very cold outside, but it's nice and warm at home.",
+      "type": "sentence",
+      "concept": "weather",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2015",
+      "hanzi": "外边",
+      "pinyin": "wàibian",
+      "english": "outside",
+      "type": "word",
+      "concept": "directions",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2016",
+      "hanzi": "东面",
+      "pinyin": "dōngmiàn",
+      "english": "east / eastern side",
+      "type": "word",
+      "concept": "directions",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2017",
+      "hanzi": "暖气",
+      "pinyin": "nuǎnqì",
+      "english": "central heating / heater",
+      "type": "word",
+      "concept": "objects",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2018",
+      "hanzi": "南方家里没有暖气，所以很冷。",
+      "pinyin": "Nánfāng jiālǐ méiyǒu nuǎnqì, suǒyǐ hěn lěng.",
+      "english": "In southern China, homes don't have central heating, so it's very cold.",
+      "type": "sentence",
+      "concept": "weather",
+      "concepts": [
+        "weather",
+        "connectors_clauses"
+      ],
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2019",
+      "hanzi": "和……一样",
+      "pinyin": "hé ... yíyàng",
+      "english": "the same as...",
+      "type": "word",
+      "concept": "phrases",
+      "concepts": [
+        "phrases",
+        "comparisons"
+      ],
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2020",
+      "hanzi": "我和他一样高。",
+      "pinyin": "Wǒ hé tā yíyàng gāo.",
+      "english": "I'm as tall as him.",
+      "type": "sentence",
+      "concept": "body_appearance",
+      "concepts": [
+        "body_appearance",
+        "comparisons"
+      ],
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2021",
+      "hanzi": "今天和昨天一样冷。",
+      "pinyin": "Jīntiān hé zuótiān yíyàng lěng.",
+      "english": "It's as cold today as it was yesterday.",
+      "type": "sentence",
+      "concept": "weather",
+      "concepts": [
+        "weather",
+        "comparisons"
+      ],
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2022",
+      "hanzi": "这个蛋糕和以前一样好吃。",
+      "pinyin": "Zhège dàngāo hé yǐqián yíyàng hǎochī.",
+      "english": "This cake tastes just as good as before.",
+      "type": "sentence",
+      "concept": "food",
+      "concepts": [
+        "food",
+        "comparisons"
+      ],
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2023",
+      "hanzi": "旧金山一般很少下雨，但是今年冬天下很多雨。",
+      "pinyin": "Jiùjīnshān yìbān hěn shǎo xiàyǔ, dànshì jīnnián dōngtiān xià hěn duō yǔ.",
+      "english": "It doesn't usually rain much in San Francisco, but it's raining a lot this winter.",
+      "type": "sentence",
+      "concept": "weather",
+      "concepts": [
+        "weather",
+        "connectors_clauses"
+      ],
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2024",
+      "hanzi": "奇怪",
+      "pinyin": "qíguài",
+      "english": "strange / weird / odd",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2025",
+      "hanzi": "现在的天气很奇怪。",
+      "pinyin": "Xiànzài de tiānqì hěn qíguài.",
+      "english": "The weather is really strange these days.",
+      "type": "sentence",
+      "concept": "weather",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2026",
+      "hanzi": "大部分",
+      "pinyin": "dàbùfen",
+      "english": "most / the majority",
+      "type": "word",
+      "concept": "numbers",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2027",
+      "hanzi": "旧金山大部分时候不冷。",
+      "pinyin": "Jiùjīnshān dàbùfen shíhou bù lěng.",
+      "english": "It's not cold in San Francisco most of the time.",
+      "type": "sentence",
+      "concept": "weather",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2028",
+      "hanzi": "旧",
+      "pinyin": "jiù",
+      "english": "old / used / former",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2029",
+      "hanzi": "山",
+      "pinyin": "shān",
+      "english": "mountain / hill",
+      "type": "word",
+      "concept": "places",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2030",
+      "hanzi": "大部分时间",
+      "pinyin": "dàbùfen shíjiān",
+      "english": "most of the time",
+      "type": "word",
+      "concept": "time",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2031",
+      "hanzi": "大部分人",
+      "pinyin": "dàbùfen rén",
+      "english": "most people",
+      "type": "word",
+      "concept": "introductions",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2032",
+      "hanzi": "旧金山冬天不下雪，但是加拿大冬天下很多雪。",
+      "pinyin": "Jiùjīnshān dōngtiān bú xiàxuě, dànshì Jiānádà dōngtiān xià hěn duō xuě.",
+      "english": "It doesn't snow in San Francisco in winter, but it snows a lot in Canada.",
+      "type": "sentence",
+      "concept": "weather",
+      "concepts": [
+        "weather",
+        "connectors_clauses"
+      ],
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2033",
+      "hanzi": "今天旧金山特别冷。",
+      "pinyin": "Jīntiān Jiùjīnshān tèbié lěng.",
+      "english": "It's especially cold in San Francisco today.",
+      "type": "sentence",
+      "concept": "weather",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2034",
+      "hanzi": "冬天很少下雨，但是今年冬天下很多雨。",
+      "pinyin": "Dōngtiān hěn shǎo xiàyǔ, dànshì jīnnián dōngtiān xià hěn duō yǔ.",
+      "english": "It rarely rains in winter, but it's raining a lot this winter.",
+      "type": "sentence",
+      "concept": "weather",
+      "concepts": [
+        "weather",
+        "connectors_clauses"
+      ],
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2035",
+      "hanzi": "我不太喜欢吃辣。",
+      "pinyin": "Wǒ bú tài xǐhuan chī là.",
+      "english": "I don't really like spicy food.",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2036",
+      "hanzi": "味道",
+      "pinyin": "wèidào",
+      "english": "taste / flavor / smell",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2037",
+      "hanzi": "这个菜的味道怎么样？",
+      "pinyin": "Zhège cài de wèidào zěnmeyàng?",
+      "english": "How does this dish taste?",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2038",
+      "hanzi": "这个蛋糕是什么味道的？",
+      "pinyin": "Zhège dàngāo shì shénme wèidào de?",
+      "english": "What flavor is this cake?",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2039",
+      "hanzi": "酸",
+      "pinyin": "suān",
+      "english": "sour",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2040",
+      "hanzi": "甜",
+      "pinyin": "tián",
+      "english": "sweet",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2041",
+      "hanzi": "苦",
+      "pinyin": "kǔ",
+      "english": "bitter",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2042",
+      "hanzi": "咸",
+      "pinyin": "xián",
+      "english": "salty",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2043",
+      "hanzi": "鲜",
+      "pinyin": "xiān",
+      "english": "savory / fresh / umami",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2044",
+      "hanzi": "很鲜",
+      "pinyin": "hěn xiān",
+      "english": "very savory / full of umami",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2045",
+      "hanzi": "腥",
+      "pinyin": "xīng",
+      "english": "fishy / having a fishy smell",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2046",
+      "hanzi": "油",
+      "pinyin": "yóu",
+      "english": "oil / oily",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2047",
+      "hanzi": "很油",
+      "pinyin": "hěn yóu",
+      "english": "very oily",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2048",
+      "hanzi": "油腻",
+      "pinyin": "yóunì",
+      "english": "greasy / oily",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2049",
+      "hanzi": "这个菜太多油了。",
+      "pinyin": "Zhège cài tài duō yóu le.",
+      "english": "This dish has too much oil in it.",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2050",
+      "hanzi": "你喜欢吃什么味道的冰淇淋？",
+      "pinyin": "Nǐ xǐhuan chī shénme wèidào de bīngqílín?",
+      "english": "What flavor of ice cream do you like?",
+      "type": "sentence",
+      "concept": "food",
+      "date_added": "2026-12-10"
+    },
+    {
+      "id": "card_2051",
+      "hanzi": "巧克力味儿的冰淇淋。",
+      "pinyin": "Qiǎokèlì wèir de bīngqílín.",
+      "english": "Chocolate ice cream.",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-10"
     }
   ],
   "types": [
@@ -21740,6 +22245,12 @@
     }
   ],
   "dates": [
+    {
+      "id": "2026-12-10",
+      "label": "Dec 10, 2026",
+      "count": 46,
+      "description": "Winter weather & heating (暖气), equality comparisons (和…一样), most of (大部分), flavors & tastes (味道/酸甜苦辣咸/鲜/腥/油腻), ice cream flavors"
+    },
     {
       "id": "2026-12-09",
       "label": "Dec 9, 2026",
