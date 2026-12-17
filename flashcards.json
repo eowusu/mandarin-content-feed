@@ -1,8 +1,8 @@
 {
   "feed_version": "2.0.0",
   "version": "2.0.0",
-  "total_cards": 2102,
-  "last_updated": "2026-12-14",
+  "total_cards": 2127,
+  "last_updated": "2026-12-15",
   "concepts": [
     {
       "id": "all",
@@ -2614,7 +2614,8 @@
     },
     "双": {
       "pinyin": "shuāng",
-      "english": "pair / double"
+      "english": "pair / double",
+      "antonym": "单"
     },
     "白": {
       "pinyin": "bái",
@@ -2639,7 +2640,8 @@
     },
     "解": {
       "pinyin": "jiě",
-      "english": "to solve / to explain / to untie"
+      "english": "to solve / to explain / to untie",
+      "antonym": "结"
     },
     "决": {
       "pinyin": "jué",
@@ -3095,6 +3097,38 @@
     "极": {
       "pinyin": "jí",
       "english": "extreme / pole / utmost (in 太极 Tai Chi)"
+    },
+    "各": {
+      "pinyin": "gè",
+      "english": "each / every / respective"
+    },
+    "坡": {
+      "pinyin": "pō",
+      "english": "slope / hillside (in 新加坡 Singapore)"
+    },
+    "找": {
+      "pinyin": "zhǎo",
+      "english": "to look for / to find / to give change",
+      "antonym": "丢"
+    },
+    "丢": {
+      "pinyin": "diū",
+      "english": "to lose / to misplace / to throw",
+      "antonym": "找"
+    },
+    "结": {
+      "pinyin": "jié",
+      "english": "to settle / to tie / knot (in 结账 pay the bill)",
+      "antonym": "解"
+    },
+    "账": {
+      "pinyin": "zhàng",
+      "english": "bill / account / debt (in 结账 pay the bill)"
+    },
+    "单": {
+      "pinyin": "dān",
+      "english": "single / bill / list (in 买单 pay the bill)",
+      "antonym": "双"
     }
   },
   "cards": [
@@ -22758,6 +22792,244 @@
         "complements_aspect"
       ],
       "date_added": "2026-12-14"
+    },
+    {
+      "id": "card_2103",
+      "hanzi": "我的大部分同事都休假了。",
+      "pinyin": "Wǒ de dàbùfen tóngshì dōu xiūjià le.",
+      "english": "Most of my coworkers have taken time off / gone on vacation.",
+      "type": "sentence",
+      "concept": "work_school",
+      "date_added": "2026-12-15"
+    },
+    {
+      "id": "card_2104",
+      "hanzi": "各",
+      "pinyin": "gè",
+      "english": "each / every / respective",
+      "type": "word",
+      "concept": "numbers",
+      "date_added": "2026-12-15"
+    },
+    {
+      "id": "card_2105",
+      "hanzi": "各回各家，各找各妈。",
+      "pinyin": "Gè huí gè jiā, gè zhǎo gè mā.",
+      "english": "Everyone goes back to their own home and finds their own mom.",
+      "type": "sentence",
+      "concept": "phrases",
+      "date_added": "2026-12-15"
+    },
+    {
+      "id": "card_2106",
+      "hanzi": "新加坡",
+      "pinyin": "Xīnjiāpō",
+      "english": "Singapore",
+      "type": "word",
+      "concept": "places",
+      "date_added": "2026-12-15"
+    },
+    {
+      "id": "card_2107",
+      "hanzi": "我这个星期天回加拿大，我老婆这个星期天回新加坡。",
+      "pinyin": "Wǒ zhège xīngqītiān huí Jiānádà, wǒ lǎopó zhège xīngqītiān huí Xīnjiāpō.",
+      "english": "I'm going back to Canada this Sunday, and my wife is going back to Singapore this Sunday.",
+      "type": "sentence",
+      "concept": "places",
+      "date_added": "2026-12-15"
+    },
+    {
+      "id": "card_2108",
+      "hanzi": "然后她12月30号去加拿大。",
+      "pinyin": "Ránhòu tā shí'èr yuè sānshí hào qù Jiānádà.",
+      "english": "Then she's going to Canada on December 30th.",
+      "type": "sentence",
+      "concept": "time",
+      "date_added": "2026-12-15"
+    },
+    {
+      "id": "card_2109",
+      "hanzi": "我12月30回温哥华，我跟老婆在温哥华见。",
+      "pinyin": "Wǒ shí'èr yuè sānshí huí Wēngēhuá, wǒ gēn lǎopó zài Wēngēhuá jiàn.",
+      "english": "I'm returning to Vancouver on December 30th, and I'll meet my wife in Vancouver.",
+      "type": "sentence",
+      "concept": "places",
+      "date_added": "2026-12-15"
+    },
+    {
+      "id": "card_2110",
+      "hanzi": "1月2号我们一起回旧金山。",
+      "pinyin": "Yī yuè èr hào wǒmen yìqǐ huí Jiùjīnshān.",
+      "english": "On January 2nd, we'll return to San Francisco together.",
+      "type": "sentence",
+      "concept": "time",
+      "date_added": "2026-12-15"
+    },
+    {
+      "id": "card_2111",
+      "hanzi": "我老家现在1度。",
+      "pinyin": "Wǒ lǎojiā xiànzài yī dù.",
+      "english": "It's currently 1 degree in my hometown.",
+      "type": "sentence",
+      "concept": "weather",
+      "date_added": "2026-12-15"
+    },
+    {
+      "id": "card_2112",
+      "hanzi": "你老家今年下了很多雪吗？",
+      "pinyin": "Nǐ lǎojiā jīnnián xià le hěn duō xuě ma?",
+      "english": "Has it snowed a lot in your hometown this year?",
+      "type": "sentence",
+      "concept": "weather",
+      "date_added": "2026-12-15"
+    },
+    {
+      "id": "card_2113",
+      "hanzi": "圣诞节的时候下雪会更美。",
+      "pinyin": "Shèngdànjié de shíhou xiàxuě huì gèng měi.",
+      "english": "It would be even more beautiful if it snowed at Christmas.",
+      "type": "sentence",
+      "concept": "weather",
+      "concepts": [
+        "weather",
+        "connectors_clauses",
+        "comparisons"
+      ],
+      "date_added": "2026-12-15"
+    },
+    {
+      "id": "card_2114",
+      "hanzi": "送餐",
+      "pinyin": "sòngcān",
+      "english": "food delivery / to deliver meals",
+      "type": "word",
+      "concept": "food",
+      "date_added": "2026-12-15"
+    },
+    {
+      "id": "card_2115",
+      "hanzi": "送餐送得慢。",
+      "pinyin": "Sòngcān sòng de màn.",
+      "english": "The food delivery is slow.",
+      "type": "sentence",
+      "concept": "food",
+      "concepts": [
+        "food",
+        "complements_aspect"
+      ],
+      "date_added": "2026-12-15"
+    },
+    {
+      "id": "card_2116",
+      "hanzi": "试",
+      "pinyin": "shì",
+      "english": "to try / to test",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-12-15"
+    },
+    {
+      "id": "card_2117",
+      "hanzi": "试试",
+      "pinyin": "shìshi",
+      "english": "give it a try",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-12-15"
+    },
+    {
+      "id": "card_2118",
+      "hanzi": "试一试",
+      "pinyin": "shì yi shì",
+      "english": "give it a try",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-12-15"
+    },
+    {
+      "id": "card_2119",
+      "hanzi": "试一下",
+      "pinyin": "shì yíxià",
+      "english": "try it out",
+      "type": "word",
+      "concept": "verbs_adjectives",
+      "date_added": "2026-12-15"
+    },
+    {
+      "id": "card_2120",
+      "hanzi": "问一个问题",
+      "pinyin": "wèn yí ge wèntí",
+      "english": "to ask a question",
+      "type": "word",
+      "concept": "phrases",
+      "date_added": "2026-12-15"
+    },
+    {
+      "id": "card_2121",
+      "hanzi": "我可以问你一个问题吗？",
+      "pinyin": "Wǒ kěyǐ wèn nǐ yí ge wèntí ma?",
+      "english": "Can I ask you a question?",
+      "type": "sentence",
+      "concept": "phrases",
+      "date_added": "2026-12-15"
+    },
+    {
+      "id": "card_2122",
+      "hanzi": "结账",
+      "pinyin": "jiézhàng",
+      "english": "to pay the bill / to check out",
+      "type": "word",
+      "concept": "shopping",
+      "date_added": "2026-12-15"
+    },
+    {
+      "id": "card_2123",
+      "hanzi": "买单",
+      "pinyin": "mǎidān",
+      "english": "to pay the bill (at a restaurant)",
+      "type": "word",
+      "concept": "shopping",
+      "date_added": "2026-12-15"
+    },
+    {
+      "id": "card_2124",
+      "hanzi": "我可以看看你的书吗？",
+      "pinyin": "Wǒ kěyǐ kànkan nǐ de shū ma?",
+      "english": "Can I take a look at your book?",
+      "type": "sentence",
+      "concept": "phrases",
+      "date_added": "2026-12-15"
+    },
+    {
+      "id": "card_2125",
+      "hanzi": "我可以试试。",
+      "pinyin": "Wǒ kěyǐ shìshi.",
+      "english": "I can give it a try.",
+      "type": "sentence",
+      "concept": "phrases",
+      "date_added": "2026-12-15"
+    },
+    {
+      "id": "card_2126",
+      "hanzi": "老师，我可以……吗？",
+      "pinyin": "Lǎoshī, wǒ kěyǐ ... ma?",
+      "english": "Teacher, may I...?",
+      "type": "sentence",
+      "concept": "work_school",
+      "date_added": "2026-12-15"
+    },
+    {
+      "id": "card_2127",
+      "hanzi": "您可以……，也可以……",
+      "pinyin": "Nín kěyǐ ..., yě kěyǐ ...",
+      "english": "You may..., or you can also...",
+      "type": "sentence",
+      "concept": "phrases",
+      "concepts": [
+        "phrases",
+        "connectors_clauses"
+      ],
+      "date_added": "2026-12-15"
     }
   ],
   "types": [
@@ -22779,6 +23051,12 @@
     }
   ],
   "dates": [
+    {
+      "id": "2026-12-15",
+      "label": "Dec 15, 2026",
+      "count": 25,
+      "description": "Holiday travel (新加坡/温哥华), idiom 各回各家, snow & 更美, food delivery (送餐送得慢), trying things (试一试/试一下), asking permission (可以) & paying the bill (结账/买单)"
+    },
     {
       "id": "2026-12-14",
       "label": "Dec 14, 2026",
@@ -27627,6 +27905,93 @@
           "card_2100",
           "card_2101",
           "card_2102"
+        ]
+      }
+    },
+    {
+      "id": "deck_32",
+      "order": 32,
+      "date": "2026-12-15",
+      "date_label": "Dec 15, 2026",
+      "related_date": "2026-12-15",
+      "title": "可以试试 (Part 2) · Famous Places & Permission (可以)",
+      "subtitle": "Degree complements (走得慢/送得慢), famous (有名) & asking permission or possibility with 可以",
+      "pdf_path": "slides/deck_32_2026-12-15.pdf",
+      "page_count": 5,
+      "concepts": [
+        "verbs_adjectives",
+        "phrases",
+        "work_school",
+        "shopping",
+        "complements_aspect",
+        "connectors_clauses"
+      ],
+      "card_ids": [
+        "card_1000",
+        "card_1132",
+        "card_1440",
+        "card_1631",
+        "card_1692",
+        "card_1745",
+        "card_2096",
+        "card_2100",
+        "card_2101",
+        "card_2102",
+        "card_2117",
+        "card_1056",
+        "card_019",
+        "card_2002",
+        "card_027",
+        "card_2126",
+        "card_2127",
+        "card_2124",
+        "card_2125"
+      ],
+      "page_cards": {
+        "1": [
+          "card_1000",
+          "card_1132",
+          "card_1440",
+          "card_1631",
+          "card_1692",
+          "card_1745",
+          "card_2096",
+          "card_2100",
+          "card_2101",
+          "card_2102",
+          "card_2117"
+        ],
+        "2": [
+          "card_1056",
+          "card_1440",
+          "card_2096",
+          "card_2117"
+        ],
+        "3": [
+          "card_019",
+          "card_1440",
+          "card_2002",
+          "card_2096",
+          "card_2117",
+          "card_2124",
+          "card_2125"
+        ],
+        "4": [
+          "card_027",
+          "card_1440",
+          "card_2096",
+          "card_2117",
+          "card_2126",
+          "card_2124",
+          "card_2125"
+        ],
+        "5": [
+          "card_1440",
+          "card_2096",
+          "card_2117",
+          "card_2127",
+          "card_2124",
+          "card_2125"
         ]
       }
     }
